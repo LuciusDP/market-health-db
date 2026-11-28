@@ -4,12 +4,12 @@ Automated market health intelligence database for AI-heavy equity investing.
 
 ## Latest Snapshot
 
-- Date: 2026-11-25
-- Market Health Score: 45.47
+- Date: 2026-11-27
+- Market Health Score: 47.53
 - Risk Regime: Distribution
 - Stance: Cautious
-- Confidence: 73.62%
-- Lifetime Accuracy: 62.77
+- Confidence: 71.98%
+- Lifetime Accuracy: 63.16
 
 ## Outputs
 
