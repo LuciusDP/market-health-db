@@ -1,24 +1,14 @@
 {
   "backtest": {
-    "actual_nasdaq_return": -0.5963129133123024,
-    "actual_nvda_return": -1.3008538207593068,
-    "actual_soxx_return": -0.40384806729147904,
-    "actual_sp500_return": -0.37961134727344525,
-    "actual_vix_return": 12.14575573549257,
-    "direction_correct": false,
-    "evaluated_on": "2026-12-28",
-    "evaluation_notes": [
-      "Prediction is evaluated against next-session SPY return and stored as a continuous score-vs-return record.",
-      "Neutral is correct when SPY is roughly flat; Cautious is correct when downside is contained."
-    ],
-    "expected_sp500_return": 0.42,
-    "filled_next_day": true,
-    "prediction_correct": true,
-    "score_at_prediction": 60.38,
-    "score_bucket": "60-74",
-    "sp500_return_error": -0.7996
+    "actual_nasdaq_return": null,
+    "actual_nvda_return": null,
+    "actual_soxx_return": null,
+    "actual_sp500_return": null,
+    "actual_vix_return": null,
+    "filled_next_day": false,
+    "prediction_correct": null
   },
-  "confidence": 78.3,
+  "confidence": 78.61,
   "date": "2026-12-24",
   "indicators": {
     "AAPL": {
@@ -233,40 +223,40 @@
     "BZ=F": {
       "above_200d": false,
       "above_50d": false,
-      "close": 87.940002,
-      "date": "2026-12-24",
-      "distance_from_200d": -8.669774259503138,
-      "distance_from_50d": -9.599104850315465,
+      "close": 88.580002,
+      "date": "2026-12-29",
+      "distance_from_200d": -7.899837629569673,
+      "distance_from_50d": -8.29657963060314,
       "group": "event_risk",
       "name": "Brent Crude Oil Futures",
-      "return_1d": -2.9895200664198485,
-      "return_20d": -7.049993583659287,
-      "return_5d": -1.9183603873138333,
-      "return_63d": -15.701685199386494,
-      "sma_200": 96.287949895,
-      "sma_50": 97.27780002,
-      "volume": 18922,
-      "volume_ratio_20d": 0.8129246513106595,
-      "volume_sma_20": 23276.45
+      "return_1d": -1.7415418360168244,
+      "return_20d": -7.401214409315737,
+      "return_5d": -2.2403696916414417,
+      "return_63d": -13.65629646773746,
+      "sma_200": 96.17789993,
+      "sma_50": 96.59400014,
+      "volume": 871,
+      "volume_ratio_20d": 0.04097078655913599,
+      "volume_sma_20": 21259.05
     },
     "CL=F": {
       "above_200d": false,
       "above_50d": false,
-      "close": 80.629997,
-      "date": "2026-12-24",
-      "distance_from_200d": -9.955137405319503,
-      "distance_from_50d": -8.71504023690034,
+      "close": 80.480003,
+      "date": "2026-12-29",
+      "distance_from_200d": -9.952847360205475,
+      "distance_from_50d": -8.079162150420839,
       "group": "event_risk",
       "name": "WTI Crude Oil Futures",
-      "return_1d": -0.8119128944284348,
-      "return_20d": -3.6448410611854776,
-      "return_5d": -1.0796282399796686,
-      "return_63d": -12.747545168378082,
-      "sma_200": 89.54425014,
-      "sma_50": 88.32780034,
-      "volume": 81784,
-      "volume_ratio_20d": 0.42248526242733236,
-      "volume_sma_20": 193578.35
+      "return_1d": 0.7385204748844743,
+      "return_20d": -2.330095817230693,
+      "return_5d": -1.7817902909009087,
+      "return_63d": -9.957478517257057,
+      "sma_200": 89.375400155,
+      "sma_50": 87.55360034,
+      "volume": 5558,
+      "volume_ratio_20d": 0.031772609186903035,
+      "volume_sma_20": 174930.55
     },
     "CRCL": {
       "above_200d": false,
@@ -290,37 +280,37 @@
     "DBK.DE": {
       "above_200d": true,
       "above_50d": true,
-      "close": 30.52,
-      "date": "2026-12-23",
-      "distance_from_200d": 1.4639465383633254,
-      "distance_from_50d": 0.7234133096970519,
+      "close": 30.85,
+      "date": "2026-12-28",
+      "distance_from_200d": 2.4767143503148015,
+      "distance_from_50d": 1.6963680738627085,
       "group": "portfolio_eu_financial",
       "name": "Deutsche Bank",
-      "return_1d": 1.41219808646611,
-      "return_20d": 4.987960096319233,
-      "return_5d": 8.59277708592776,
-      "return_63d": -3.904282115869029,
-      "sma_200": 30.079650005,
-      "sma_50": 30.30079998,
-      "volume": 3345043,
-      "volume_ratio_20d": 0.6224703395765593,
-      "volume_sma_20": 5373819.1
+      "return_1d": 1.081258191349943,
+      "return_20d": 3.4714035394464826,
+      "return_5d": 5.995533413502829,
+      "return_63d": -2.265170211779799,
+      "sma_200": 30.104400005,
+      "sma_50": 30.33539996,
+      "volume": 2343531,
+      "volume_ratio_20d": 0.4418317943628345,
+      "volume_sma_20": 5304124.85
     },
     "DX-Y.NYB": {
       "above_200d": true,
       "above_50d": true,
-      "close": 106.059998,
-      "date": "2026-12-24",
-      "distance_from_200d": 5.171195928726968,
-      "distance_from_50d": 2.2894053073655662,
+      "close": 106.347,
+      "date": "2026-12-29",
+      "distance_from_200d": 5.421258723982492,
+      "distance_from_50d": 2.480275112251862,
       "group": "liquidity",
       "name": "US Dollar Index",
-      "return_1d": -0.29144024749158115,
-      "return_20d": 2.3053921540540534,
-      "return_5d": 0.009424799356194669,
-      "return_63d": 5.041098296116675,
-      "sma_200": 100.84510028,
-      "sma_50": 103.68620062,
+      "return_1d": 0.27060343712244084,
+      "return_20d": 2.246897370504808,
+      "return_5d": 0.05362592855746584,
+      "return_63d": 5.0859714946434265,
+      "sma_200": 100.87813529,
+      "sma_50": 103.77314062,
       "volume": 0,
       "volume_ratio_20d": null,
       "volume_sma_20": 0
@@ -347,21 +337,21 @@
     "GC=F": {
       "above_200d": false,
       "above_50d": false,
-      "close": 3651.5,
-      "date": "2026-12-24",
-      "distance_from_200d": -14.698321248417901,
-      "distance_from_50d": -5.154218324728543,
+      "close": 3618.300049,
+      "date": "2026-12-29",
+      "distance_from_200d": -15.179559120424202,
+      "distance_from_50d": -5.459334759939328,
       "group": "safe_haven",
       "name": "Gold Futures",
-      "return_1d": 0.9091886671363403,
-      "return_20d": 3.2722424740257106,
-      "return_5d": -2.225140465360742,
-      "return_63d": -15.498013625355778,
-      "sma_200": 4280.689493385,
-      "sma_50": 3849.93400392,
-      "volume": 61849,
-      "volume_ratio_20d": 0.4618109404295322,
-      "volume_sma_20": 133927.1
+      "return_1d": 0.4218575833748517,
+      "return_20d": -1.295760798872747,
+      "return_5d": -0.48405768790056314,
+      "return_63d": -13.431588865430587,
+      "sma_200": 4265.834993875,
+      "sma_50": 3827.24200196,
+      "volume": 7279,
+      "volume_ratio_20d": 0.060979670790201536,
+      "volume_sma_20": 119367.65
     },
     "GFS": {
       "above_200d": false,
@@ -767,19 +757,19 @@
       "above_50d": false,
       "close": 5519.0,
       "date": "2026-12-24",
-      "distance_from_200d": -10.86691974065972,
-      "distance_from_50d": -2.5665650962682585,
+      "distance_from_200d": -10.724323537380853,
+      "distance_from_50d": -2.385273070079552,
       "group": "portfolio_safe_haven",
       "name": "iShares Physical Gold ETC",
       "return_1d": 1.1176255038475524,
-      "return_20d": 4.65535223286242,
-      "return_5d": -1.0931899641577036,
-      "return_63d": -11.483560545308746,
-      "sma_200": 6191.865,
-      "sma_50": 5664.38,
+      "return_20d": 7.729845793480372,
+      "return_5d": 0.199709513434998,
+      "return_63d": -12.019767256496095,
+      "sma_200": 6181.975,
+      "sma_50": 5653.86,
       "volume": 48933,
-      "volume_ratio_20d": 0.3042157691981301,
-      "volume_sma_20": 160849.65
+      "volume_ratio_20d": 0.32232874000771355,
+      "volume_sma_20": 151810.85
     },
     "SHEL.L": {
       "above_200d": true,
@@ -803,21 +793,21 @@
     "SI=F": {
       "above_200d": false,
       "above_50d": false,
-      "close": 42.810001,
-      "date": "2026-12-24",
-      "distance_from_200d": -31.95619547865618,
-      "distance_from_50d": -10.183407458224824,
+      "close": 42.41,
+      "date": "2026-12-29",
+      "distance_from_200d": -32.14977514516677,
+      "distance_from_50d": -9.87851331619256,
       "group": "safe_haven",
       "name": "Silver Futures",
-      "return_1d": 3.25366496837185,
-      "return_20d": 6.886055971539795,
-      "return_5d": -1.1818429708195133,
-      "return_63d": -33.364465715722666,
-      "sma_200": 62.91535475,
-      "sma_50": 47.66379996,
-      "volume": 25240,
-      "volume_ratio_20d": 12.508362861461457,
-      "volume_sma_20": 2017.85
+      "return_1d": 2.0624238427448205,
+      "return_20d": -1.18365024427165,
+      "return_5d": 1.1568300812601073,
+      "return_63d": -30.094941816030563,
+      "sma_200": 62.505319755,
+      "sma_50": 47.05869994,
+      "volume": 2500,
+      "volume_ratio_20d": 7.065140596297866,
+      "volume_sma_20": 353.85
     },
     "SMCI": {
       "above_200d": false,
@@ -1126,56 +1116,56 @@
     "^GSPC": {
       "above_200d": true,
       "above_50d": true,
-      "close": 7430.930176,
-      "date": "2026-12-24",
-      "distance_from_200d": 0.5357507494907487,
-      "distance_from_50d": 0.3408053860357585,
+      "close": 7418.970215,
+      "date": "2026-12-28",
+      "distance_from_200d": 0.32328866817441515,
+      "distance_from_50d": 0.267337802447698,
       "group": "major_index",
       "name": "S&P 500",
-      "return_1d": 0.7114001797090763,
-      "return_20d": 3.454796032007268,
-      "return_5d": 3.2561219855070433,
-      "return_63d": -4.035431078875162,
-      "sma_200": 7391.331064425,
-      "sma_50": 7405.69118158,
-      "volume": 2065920000,
-      "volume_ratio_20d": 0.3865265762279196,
-      "volume_sma_20": 5344833000
+      "return_1d": -0.16094837007925022,
+      "return_20d": 1.6646816522481789,
+      "return_5d": 1.6112151586526346,
+      "return_63d": -3.4452161400665204,
+      "sma_200": 7395.062814915,
+      "sma_50": 7399.1893847,
+      "volume": 1866570000,
+      "volume_ratio_20d": 0.35275848109954466,
+      "volume_sma_20": 5291354000
     },
     "^IXIC": {
       "above_200d": false,
       "above_50d": true,
-      "close": 25187.150391,
-      "date": "2026-12-24",
-      "distance_from_200d": -0.5238309108980488,
-      "distance_from_50d": 1.3265625770365386,
+      "close": 25090.630859,
+      "date": "2026-12-28",
+      "distance_from_200d": -0.9593776694873712,
+      "distance_from_50d": 1.0702031007157053,
       "group": "major_index",
       "name": "Nasdaq Composite",
-      "return_1d": 0.6320256497736931,
-      "return_20d": 6.7894646650708435,
-      "return_5d": 3.1407250593528113,
-      "return_63d": -6.951086948824548,
-      "sma_200": 25319.783242195,
-      "sma_50": 24857.40140632,
-      "volume": 6351610000,
-      "volume_ratio_20d": 0.6899600038693143,
-      "volume_sma_20": 9205765500
+      "return_1d": -0.3832094163160549,
+      "return_20d": 3.983219125966153,
+      "return_5d": 0.8134430622807498,
+      "return_63d": -6.449386416597269,
+      "sma_200": 25333.676494145,
+      "sma_50": 24824.95343756,
+      "volume": 7277242000,
+      "volume_ratio_20d": 0.7831414336528003,
+      "volume_sma_20": 9292372600
     },
     "^TNX": {
       "above_200d": true,
       "above_50d": true,
-      "close": 5.028,
-      "date": "2026-12-24",
-      "distance_from_200d": 6.920258496949527,
-      "distance_from_50d": 0.8039455482267144,
+      "close": 5.036,
+      "date": "2026-12-28",
+      "distance_from_200d": 7.003570681106619,
+      "distance_from_50d": 0.9857946114172345,
       "group": "rates",
       "name": "US 10Y Treasury Yield",
-      "return_1d": 0.0,
-      "return_20d": 3.712871287128716,
-      "return_5d": 1.1466505733252808,
-      "return_63d": -3.009259259259267,
-      "sma_200": 4.70257,
-      "sma_50": 4.9879,
+      "return_1d": 0.15910898965791898,
+      "return_20d": 2.0259319286871857,
+      "return_5d": 1.1448081944165356,
+      "return_63d": -3.8931297709923762,
+      "sma_200": 4.706385,
+      "sma_50": 4.98684,
       "volume": 0,
       "volume_ratio_20d": null,
       "volume_sma_20": 0
@@ -1183,18 +1173,18 @@
     "^VIX": {
       "above_200d": false,
       "above_50d": false,
-      "close": 14.82,
-      "date": "2026-12-24",
-      "distance_from_200d": -20.536193072098552,
-      "distance_from_50d": -30.630318316517922,
+      "close": 15.43,
+      "date": "2026-12-28",
+      "distance_from_200d": -17.111193502895162,
+      "distance_from_50d": -27.46537772520662,
       "group": "volatility",
       "name": "CBOE Volatility Index",
-      "return_1d": -5.484693877551017,
-      "return_20d": -44.70149047393621,
-      "return_5d": -27.281645107048334,
-      "return_63d": -7.778469197261984,
-      "sma_200": 18.65000001,
-      "sma_50": 21.36379992,
+      "return_1d": 4.116059379217263,
+      "return_20d": -35.19529337233488,
+      "return_5d": -11.270840211089139,
+      "return_63d": -3.8029985160225377,
+      "sma_200": 18.615300005,
+      "sma_50": 21.27259992,
       "volume": 0,
       "volume_ratio_20d": null,
       "volume_sma_20": 0
@@ -1267,7 +1257,7 @@
       "unavailable_symbols": []
     }
   },
-  "market_health_score": 60.38,
+  "market_health_score": 60.76,
   "metadata": {
     "data_source": "Yahoo Finance chart endpoint",
     "engine_version": "1.0",
@@ -1275,215 +1265,215 @@
       "market_data": {},
       "news": {}
     },
-    "generated_at": "2026-12-27T19:20:04+00:00"
+    "generated_at": "2026-12-29T02:07:50+00:00"
   },
   "news": {
     "errors": {},
     "groups": {
       "ai": [
         {
-          "link": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 19:07:02 +0000",
+          "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 22:50:34 +0000",
           "source": "Yahoo Finance",
-          "title": "Shopify Stock Has Nearly Doubled From Its May Low. Here's My Price Estimate for the End of 2027."
+          "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?"
         },
         {
-          "link": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 18:50:05 +0000",
+          "link": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 01:20:03 +0000",
           "source": "Yahoo Finance",
-          "title": "Nvidia Or Anthropic? Own Both, But Not Equally"
+          "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?"
         },
         {
-          "link": "https://www.fool.com/investing/2026/12/27/the-great-rotation-into-old-economy-stocks-is-a-myth/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 18:50:02 +0000",
+          "link": "https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:21:02 +0000",
           "source": "Yahoo Finance",
-          "title": "The Great Rotation Into Old-Economy Stocks Is a Myth"
+          "title": "Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom."
         },
         {
-          "link": "https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 17:50:02 +0000",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:19:50 +0000",
           "source": "Yahoo Finance",
-          "title": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip."
+          "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus"
         },
         {
-          "link": "https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 17:40:02 +0000",
+          "link": "https://www.thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:00:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Nvidia Stock Is Cheaper Than Walmart And 90 Giants"
+          "title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall"
         },
         {
-          "link": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 17:05:01 +0000",
+          "link": "https://www.fool.com/investing/2026/12/28/would-warren-buffett-buy-nvidia-right-now/?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 23:20:02 +0000",
           "source": "Yahoo Finance",
-          "title": "Will the Stock Market Crash in 2027? What History Says."
+          "title": "Would Warren Buffett Buy Nvidia Right Now?"
         }
       ],
       "energy": [
         {
-          "link": "https://www.kiplinger.com/investing/mutual-funds/global-dividends-are-paying-off-for-this-top-janus-henderson-fund?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 14:30:00 +0000",
+          "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200019772.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 20:00:19 +0000",
           "source": "Yahoo Finance",
-          "title": "Global Dividends Are Paying Off for This Top Janus Henderson Fund"
+          "title": "BC-OILS"
         },
         {
-          "link": "http://www.intellinews.com/gulf-war-lifts-russia-china-trade-33-4-to-271-8bn-in-11m26-as-moscows-reliance-on-beijing-deepens/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 13:51:23 +0000",
+          "link": "https://finance.yahoo.com/energy/articles/keo-energy-designated-offtaker-under-192500876.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 19:25:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Gulf war lifts Russia-China trade 33.4% to $271.8bn in 11M26, as Moscow's reliance on Beijing deepens"
+          "title": "KEO Energy Designated as Offtaker Under Petrourdaneta Crude Oil Swap Arrangement with PDVSA"
         },
         {
-          "link": "http://www.intellinews.com/iran-can-cover-state-payroll-without-oil-but-broader-spending-gap-points-to-money-printing-fdd/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 13:06:37 +0000",
+          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-185911865.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:59:11 +0000",
           "source": "Yahoo Finance",
-          "title": "Iran can cover state payroll without oil, but broader spending gap points to money printing - FDD"
+          "title": "Sector Update: Energy Stocks Rise Monday Afternoon"
         },
         {
-          "link": "http://www.intellinews.com/turkey-and-iraq-agree-oil-backed-financing-for-17bn-development-road/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 13:06:34 +0000",
+          "link": "https://stocktwits.com/news-articles/markets/equity/rcl-cch-nclh-uso-stocks-dip-us-cruise-liner-stocks-suffer-amid-us-strike-on-cuba-but-oil-supply-concerns-quickly-fade/cNdMu18Raaf?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:21:53 +0000",
           "source": "Yahoo Finance",
-          "title": "Turkey and Iraq agree oil-backed financing for $17bn Development Road"
+          "title": "RCL, CCH, NCLH Stocks Dip: US Cruise Liner Stocks Suffer Amid US Strike On Cuba, But Oil Supply Concerns Quickly Fade"
         },
         {
-          "link": "https://financialpost.com/news/oil-markets-gas-prices-fp-video-explains/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 12:00:00 +0000",
+          "link": "https://finance.yahoo.com/energy/articles/mercuria-set-bring-first-oil-182100604.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:21:00 +0000",
           "source": "Yahoo Finance",
-          "title": "What\u2019s driving oil markets and why you should care: FP Video explains"
+          "title": "Mercuria Set to Bring First Oil Imports to Argentina Since 2018"
         },
         {
-          "link": "https://www.tikr.com/blog/eog-resources-or-rli-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261227-7vv6478j&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 16:09:08 +0000",
+          "link": "https://finance.yahoo.com/economy/articles/smx-rising-production-costs-turning-181500310.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:15:00 +0000",
           "source": "Yahoo Finance",
-          "title": "EOG Resources or RLI: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine"
+          "title": "SMX: Rising Production Costs Are Turning Plastic Recycling Into a Business Necessity"
         }
       ],
       "geopolitical": [
         {
-          "link": "https://www.trefis.com/stock/xle/articles/638666/energy-stocks-are-up-43-and-still-the-cheapest/2026-12-27?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 15:55:07 +0000",
+          "link": "https://finance.yahoo.com/markets/article/in-cuba-the-white-house-could-have-a-simpler-economic-picture-than-in-iran-232105008.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 23:21:05 +0000",
           "source": "Yahoo Finance",
-          "title": "Energy Stocks Are Up 43% And Still The Cheapest"
+          "title": "In Cuba, the White House could have a simpler economic picture than in Iran"
         },
         {
-          "link": "https://www.fool.com/earnings/takeaways/2026/12/27/franco-nevada-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 13:59:06 +0000",
+          "link": "https://finance.yahoo.com/energy/articles/oil-steadies-hormuz-shipping-risks-013029162.html?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 01:30:29 +0000",
           "source": "Yahoo Finance",
-          "title": "Franco-Nevada Q3: Revenue Up 13% on Higher Prices"
+          "title": "Oil steadies as Hormuz shipping risks persist, Iran talks remain stalled"
         },
         {
-          "link": "https://beincrypto.com/us-attack-cuba-oil-prices/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 13:01:00 +0000",
+          "link": "https://www.thestreet.com/investing/goldman-sachs-offers-clear-advice-to-gold-investors-for-2027?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:00:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Would a US Attack on Cuba Raise Oil Prices? Everything To Know"
+          "title": "Goldman Sachs offers clear advice to gold investors for 2027"
         },
         {
-          "link": "https://beincrypto.com/gold-price-forecast-2027-wall-street/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 12:11:34 +0000",
+          "link": "https://nypost.com/2026/12/28/business/diesel-falls-below-5-a-gallon-for-first-time-in-five-months/?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 21:33:45 +0000",
           "source": "Yahoo Finance",
-          "title": "Why Wall Street\u2019s Gold Prediction Went Wrong in 2026"
+          "title": "Diesel falls below $5 a gallon for first time in five months"
         },
         {
-          "link": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-sp-500-2027-target/cNdAeQzRaBZ?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 08:22:29 +0000",
+          "link": "https://finance.yahoo.com/energy/articles/natural-gas-liquids-drive-midstream-211005952.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 21:10:05 +0000",
           "source": "Yahoo Finance",
-          "title": "Ed Yardeni Sees A Rocky Start To 2027, But Still Expects S&P 500 To Hit 8,500 \u2014 'Worry But Be Happy'"
+          "title": "Natural Gas Liquids to Drive Midstream Energy Growth in 2027, TPH Says"
         },
         {
-          "link": "https://247wallst.com/personal-finance/2026/12/26/his-late-wife-bought-two-kilo-gold-bars-with-her-inheritance-in-2009-for-56392-the-71-year-old-widower-found-them-in-her-safe-deposit-box-worth-235194-and-the-gain-from-her-lifetime-will-never-b/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 04:24:00 +0000",
+          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205310631.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 20:53:10 +0000",
           "source": "Yahoo Finance",
-          "title": "His Late Wife Bought Two Kilo Gold Bars With Her Inheritance in 2009 for $56,392. The 71-Year-Old Widower Found Them in Her Safe Deposit Box Worth $235,194, and the Gain From Her Lifetime Will Never Be Taxed"
+          "title": "Sector Update: Energy Stocks Rise Late Afternoon"
         }
       ],
       "macro": [
         {
-          "link": "https://finance.yahoo.com/video/ai-inflation-politics-shape-wall-133842881.html?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 13:38:42 +0000",
+          "link": "https://finance.yahoo.com/markets/currencies/articles/strong-us-dollar-could-shape-220541367.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 22:05:41 +0000",
           "source": "Yahoo Finance",
-          "title": "AI, Inflation and Politics Shape Wall Street's Outlook"
+          "title": "How A Strong US Dollar Could Shape Philip Morris Stock and Global Earnings"
         },
         {
-          "link": "https://247wallst.com/investing/2026/12/26/the-u-s-dollars-8-week-winning-streak-just-ended-its-best-year-since-2022-is-still-within-reach/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 15:33:27 +0000",
+          "link": "https://financialpost.com/news/news-of-the-day-nova-scotias-big-bet-2027s-margin-of-error-arctic-defences-moment-oilpatch-dealmaker-predictions-and-more/?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 22:03:11 +0000",
           "source": "Yahoo Finance",
-          "title": "The U.S. Dollar\u2019s 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach."
+          "title": "News of the day: Nova Scotia\u2019s big bet, 2027\u2019s margin of error, Arctic defence\u2019s moment, oilpatch dealmaker predictions and more"
         },
         {
-          "link": "https://investorshub.advfn.com/market-news/article/42230/btig-identifies-us-dollar-and-real-yields-as-potential-drivers-of-further-precious-metals-gains?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 11:20:00 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210808417.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 21:08:08 +0000",
           "source": "Yahoo Finance",
-          "title": "BTIG Identifies US Dollar and Real Yields as Potential Drivers of Further Precious Metals Gains"
+          "title": "Australian Stock Market Today: ASX Futures Rise On Cuba Strikes And Safe Haven Shift"
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/safran-stock-airbus-shares-dollar-080630037.html?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 08:06:30 +0000",
+          "link": "https://www.thestreet.com/crypto/markets/donald-trump-bombed-cuba-bitcoin-and-gold-both-fell?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:56:30 +0000",
           "source": "Yahoo Finance",
-          "title": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch"
+          "title": "Donald Trump bombed Cuba, Bitcoin and gold both fell"
         },
         {
-          "link": "https://finance.yahoo.com/markets/currencies/articles/citi-2027-usd-jpy-forecast-080352846.html?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 08:03:52 +0000",
+          "link": "https://www.barchart.com/story/news/9454371/dollar-advances-as-us-strikes-cuba?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 15:36:21 +0000",
           "source": "Yahoo Finance",
-          "title": "Citi\u2019s 2027 USD/JPY forecast: Key rate drivers and currency targets"
+          "title": "Dollar Advances as US Strikes Cuba"
         },
         {
-          "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-fall-japan-china-us-043403951.html?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 04:34:03 +0000",
+          "link": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 14:45:40 +0000",
           "source": "Yahoo Finance",
-          "title": "Shares fall in Japan and China after US stocks finish a second straight winning week"
+          "title": "Wall Street slips and dollar rises after US strikes on Cuba"
         }
       ],
       "market": [
         {
-          "link": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 14:36:02 +0000",
+          "link": "https://finance.yahoo.com/video/why-10-year-yields-and-gold-are-ignoring-the-cuba-strikes-180141185.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:01:41 +0000",
           "source": "Yahoo Finance",
-          "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into"
+          "title": "Why 10-year yields and gold are ignoring the Cuba strikes"
         },
         {
-          "link": "https://247wallst.com/investing/2026/12/26/billionaire-nelson-peltzs-firm-slashed-one-financial-stock-by-83-after-helping-take-a-rival-private/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 21:35:12 +0000",
+          "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-lower-us-181017020.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:10:17 +0000",
           "source": "Yahoo Finance",
-          "title": "Billionaire Nelson Peltz\u2019s Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private"
+          "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday"
         },
         {
-          "link": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 20:50:02 +0000",
+          "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:07:17 +0000",
           "source": "Yahoo Finance",
-          "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now"
+          "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money"
         },
         {
-          "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 16:32:57 +0000",
+          "link": "https://finance.yahoo.com/video/ai-narratives-for-2027-10-year-yields-and-gold-ignoring-cuba-strikes-183825210.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 18:38:25 +0000",
           "source": "Yahoo Finance",
-          "title": "5 Stocks That Historically Rally After Christmas"
+          "title": "AI narratives for 2027, 10-year yields and gold ignoring Cuba strikes"
         },
         {
-          "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 17:34:58 +0000",
+          "link": "https://247wallst.com/investing/etf/2026/12/28/this-strategy-beat-the-market-by-almost-2-to-1-in-2026-heres-why-you-shouldnt-use-it/?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 16:30:38 +0000",
           "source": "Yahoo Finance",
-          "title": "Greg Abel\u2019s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500"
+          "title": "This Strategy Beat the Market by Almost 2-to-1 in 2026. Here\u2019s Why You Shouldn\u2019t Use It."
         },
         {
-          "link": "https://247wallst.com/investing/2026/12/27/jim-cramer-says-reinvesting-dividends-is-where-some-big-money-can-be-made/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 17:07:09 +0000",
+          "link": "https://www.barchart.com/story/news/9453842/spy-vs-rsp-are-you-really-diversified-heading-into-2027?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 15:00:02 +0000",
           "source": "Yahoo Finance",
-          "title": "Jim Cramer Says Reinvesting Dividends Is Where \u2018Some Big Money Can Be Made\u2019"
+          "title": "SPY vs. RSP: Are You Really Diversified Heading Into 2027?"
         }
       ]
     },
     "portfolio_symbols": {
       "AAPL": [
         {
-          "link": "https://www.tikr.com/blog/apple-is-up-27-5-in-2026-its-january-report-must-show-the-memory-squeeze-is-peaking?ref=yahoofinance&tlnk=yf-261227-2f3gfjrr&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 16:51:08 +0000",
+          "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:19:50 +0000",
           "source": "Yahoo Finance",
-          "title": "Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking"
+          "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage \u2014  BE, NVDA, ASML, AAPL, IONQ In Focus"
         },
         {
-          "link": "https://247wallst.com/investing/2026/12/27/not-apple-not-nvidia-this-could-be-2027s-biggest-stock-winner/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 16:33:12 +0000",
+          "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:07:17 +0000",
           "source": "Yahoo Finance",
-          "title": "Not Apple. Not Nvidia. This Could Be 2027\u2019s Biggest Stock Winner"
+          "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money"
         }
       ],
       "AEM": [
@@ -1516,58 +1506,58 @@
       ],
       "AIR.PA": [
         {
+          "link": "https://finance.yahoo.com/video/why-planes-engines-worth-more-193420324.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 19:34:20 +0000",
+          "source": "Yahoo Finance",
+          "title": "Why a Plane's Engines Can Be Worth More Than the Plane Itself"
+        },
+        {
           "link": "https://finance.yahoo.com/markets/stocks/articles/safran-stock-airbus-shares-dollar-080630037.html?.tsrc=rss",
           "published": "Sat, 26 Dec 2026 08:06:30 +0000",
           "source": "Yahoo Finance",
           "title": "Safran Stock And Airbus Shares With Dollar Exposure Eurozone Investors Should Watch"
-        },
-        {
-          "link": "https://finance.yahoo.com/technology/articles/military-vertical-off-landing-aircraft-155500899.html?.tsrc=rss",
-          "published": "Wed, 23 Dec 2026 15:55:00 +0000",
-          "source": "Yahoo Finance",
-          "title": "Military Vertical Take-Off and Landing Aircraft Market Forecast to Grow from $51.0 Billion (2025) to $89.1 Billion by 2034, Profiling Boeing, Lockheed Martin, Airbus & 7 Other Key Players"
         }
       ],
       "AMD": [
         {
-          "link": "https://www.tikr.com/blog/amd-fell-6-2-in-a-week-on-new-chip-curbs-its-17-billion-forecast-is-the-real-test?ref=yahoofinance&tlnk=yf-261227-2426fcv4&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 15:20:09 +0000",
+          "link": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87&.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 20:50:20 +0000",
           "source": "Yahoo Finance",
-          "title": "AMD Fell 6.2% in a Week on New Chip Curbs. Its $17 Billion Forecast Is the Real Test"
+          "title": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal"
         },
         {
-          "link": "https://www.tikr.com/blog/ai-coding-agents-spend-very-different-machine-time-on-intel-and-amd-chips-per-semianalysis-thats-bad-news-for-intel?ref=yahoofinance&tlnk=yf-261227-3qmrjq5h&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 15:06:37 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amds-17-billion-forecast-meets-203751369.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 20:37:51 +0000",
           "source": "Yahoo Finance",
-          "title": "AI Coding Agents Spend \u201cVery Different Machine Time\u201d on Intel and AMD Chips, per SemiAnalysis. That\u2019s Bad News for Intel"
+          "title": "AMD's $17 Billion Forecast Meets New Chip Export Rules on January 1"
         }
       ],
       "BABA": [
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/alibaba-baba-keeps-making-news-213019375.html?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 21:30:19 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/class-action-altering-investment-case-231302019.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 23:13:02 +0000",
           "source": "Yahoo Finance",
-          "title": "Alibaba (BABA) Keeps Making News. Can It Cover the AI Bill?"
+          "title": "Is New Class Action Altering The Investment Case For Alibaba Stock?"
         },
         {
-          "link": "https://www.fool.com/coverage/charts/2026/12/26/alibaba-group-vs-booking-holdings-which-company-is-seeing-the-better-revenue-trend/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 18:20:03 +0000",
+          "link": "https://finance.yahoo.com/technology/ai/articles/alibabas-ai-sales-hit-2-174051556.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 17:40:51 +0000",
           "source": "Yahoo Finance",
-          "title": "Alibaba Group vs. Booking Holdings: Which Company Is Seeing the Better Revenue Trend?"
+          "title": "Alibaba's AI Sales Hit $2.7 Billion While Its Quarterly Cash Outflow Reached $5.1 Billion"
         }
       ],
       "BARC.L": [
         {
-          "link": "https://www.tikr.com/blog/barclays-sees-anthropics-quarterly-growth-slowing-to-about-14-we-see-4q-as-the-trough-time-to-buy?ref=yahoofinance&tlnk=yf-261227-f3mp242x&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 11:12:04 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-lse-barc-stock-looks-010643890.html?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 01:06:43 +0000",
           "source": "Yahoo Finance",
-          "title": "Barclays Sees Anthropic\u2019s Quarterly Growth Slowing to About 14%: \u201cWe See 4Q as the Trough.\u201d Time to Buy?"
+          "title": "Barclays (LSE:BARC) Stock Looks Reasonable On A 193% Three Year Run"
         },
         {
-          "link": "https://www.fool.com/investing/2026/12/23/73-of-investors-expect-ai-spending-to-peak-by-2028-should-you-sell-nvidia-microsoft-or-oracle-stock/?.tsrc=rss",
-          "published": "Wed, 23 Dec 2026 15:04:58 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-lse-barc-why-getting-231242378.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 23:12:42 +0000",
           "source": "Yahoo Finance",
-          "title": "73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock?"
+          "title": "Barclays (LSE:BARC), Why Is It Getting Attention Today?"
         }
       ],
       "BP.L": [
@@ -1578,24 +1568,24 @@
           "title": "Waterstones-owner Elliott weighs \u00a31.5bn bid for cinema chain Vue"
         },
         {
-          "link": "https://www.tikr.com/blog/bp-or-cvs-the-one-dividend-stock-id-hold-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261227-jhqxf75x&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 14:07:31 +0000",
+          "link": "https://www.tikr.com/blog/bp-or-watermark-utilities-i-can-only-pick-one-dividend-stock-for-the-next-20-years-heres-mine?ref=yahoofinancedividend&tlnk=yf-261228-q8ff6p5w&.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 16:08:12 +0000",
           "source": "Yahoo Finance",
-          "title": "BP or CVS: The One Dividend Stock I\u2019d Hold for the Next 20 Years"
+          "title": "BP or Watermark Utilities: I Can Only Pick One Dividend Stock for the Next 20 Years. Here\u2019s Mine"
         }
       ],
       "CRCL": [
         {
-          "link": "https://www.tikr.com/blog/coinbases-christmas-hack-could-be-costly-circle-has-31-of-usdc-riding-on-coinbase?ref=yahoofinance&tlnk=yf-261227-3pq8pvqg&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 09:57:54 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-fintech-stocks-2027-stablecoins-142500135.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 14:25:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Coinbase\u2019s Christmas Hack \u201cCould Be Costly.\u201d Circle Has 31% of USDC Riding on Coinbase"
+          "title": "3 Fintech Stocks for 2027 as Stablecoins Create Payment Opportunities"
         },
         {
-          "link": "https://finance.yahoo.com/markets/crypto/articles/coinbase-circle-block-compared-amid-183942649.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 18:39:42 +0000",
+          "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 12:01:03 +0000",
           "source": "Yahoo Finance",
-          "title": "Coinbase, Circle and Block compared amid crypto equity rebound"
+          "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks"
         }
       ],
       "DBK.DE": [
@@ -1670,30 +1660,30 @@
       ],
       "LULU": [
         {
-          "link": "https://www.tikr.com/blog/figs-is-up-102-in-2026-as-demand-is-far-outstripping-our-supply?ref=yahoofinance&tlnk=yf-261226-v6rvvr8p&.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 07:31:19 +0000",
+          "link": "https://stocktwits.com/news-articles/markets/equity/lululemon-faces-terrible-holiday-as-privately-held-alo-opens-nearby-stores-says-analyst/cNduRjRRaaK?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 23:22:10 +0000",
           "source": "Yahoo Finance",
-          "title": "FIGS Is Up 102% in 2026 as \u201cDemand Is Far Outstripping Our Supply\u201d"
+          "title": "Lululemon Faces \u2018Terrible Holiday\u2019 As Privately Held Alo Opens Nearby Stores, Says Analyst"
         },
         {
-          "link": "https://www.fool.com/investing/2026/12/24/lululemon-is-exiting-footwear-these-2-shoe-stocks-could-pick-up-the-slack/?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 17:02:02 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/lulus-2027-footwear-exit-sharpen-163700980.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 16:37:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Lululemon Is Exiting Footwear. These 2 Shoe Stocks Could Pick Up the Slack."
+          "title": "Can LULU's 2027 Footwear Exit Sharpen Its Focus on Technical Apparel?"
         }
       ],
       "MKS.L": [
+        {
+          "link": "https://finance.yahoo.com/technology/articles/hacks-outages-push-investors-price-145039261.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 14:50:39 +0000",
+          "source": "Yahoo Finance",
+          "title": "Hacks and outages push investors to price in companies\u2019 tech dependence"
+        },
         {
           "link": "https://uk.finance.yahoo.com/news/m-predicts-least-boozy-christmas-130825636.html?.tsrc=rss",
           "published": "Fri, 18 Dec 2026 13:08:25 +0000",
           "source": "Yahoo Finance",
           "title": "M&S predicts least boozy Christmas on record"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/retail-wholesale-stocks-lagging-marks-134002462.html?.tsrc=rss",
-          "published": "Thu, 17 Dec 2026 13:40:02 +0000",
-          "source": "Yahoo Finance",
-          "title": "Are Retail-Wholesale Stocks Lagging  Marks and Spencer Group (MAKSY) This Year?"
         }
       ],
       "NDA-FI.HE": [
@@ -1712,16 +1702,16 @@
       ],
       "NVDA": [
         {
-          "link": "https://www.fool.com/investing/2026/12/27/shopify-stock-has-nearly-doubled-from-its-may-low-here-s-my-price-estimate-for-the-end-of-2027/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 19:07:02 +0000",
+          "link": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 22:50:34 +0000",
           "source": "Yahoo Finance",
-          "title": "Shopify Stock Has Nearly Doubled From Its May Low. Here's My Price Estimate for the End of 2027."
+          "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?"
         },
         {
-          "link": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 18:50:05 +0000",
+          "link": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 01:20:03 +0000",
           "source": "Yahoo Finance",
-          "title": "Nvidia Or Anthropic? Own Both, But Not Equally"
+          "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?"
         }
       ],
       "NVTS": [
@@ -1754,30 +1744,30 @@
       ],
       "ORCL": [
         {
-          "link": "https://finance.yahoo.com/markets/options/articles/ai-debt-insurance-surges-record-170000759.html?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 17:00:00 +0000",
+          "link": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87&.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 20:50:20 +0000",
           "source": "Yahoo Finance",
-          "title": "AI debt insurance surges to record level"
+          "title": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal"
         },
         {
-          "link": "https://stocktwits.com/news-articles/markets/equity/arthur-hayes-says-an-oracle-or-soft-bank-bankruptcy-would-signal-the-ai-bubble-has-popped-he-d-bet-on-crypto-and-gold-for-5x-returns/cNdAaFlRaBp?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 10:26:02 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-says-replaced-contracts-chip-203804080.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 20:38:04 +0000",
           "source": "Yahoo Finance",
-          "title": "Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped \u2014 He'd Bet On Crypto And Gold For 5x Returns"
+          "title": "Oracle Says It Replaced Contracts a Chip Rule Removed From Its $638 Billion Backlog"
         }
       ],
       "PLTR": [
         {
-          "link": "https://www.tikr.com/blog/jpmorgan-sees-palantir-at-262-michael-burry-is-short-new-contracts-will-settle-it?ref=yahoofinance&tlnk=yf-261227-r3q3r9vj&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 15:36:11 +0000",
+          "link": "https://www.barchart.com/story/news/9456717/up-83-in-six-months-why-palantir-stock-is-poised-for-another-big-run-in-2027?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 19:07:09 +0000",
           "source": "Yahoo Finance",
-          "title": "JPMorgan Sees Palantir at $262. Michael Burry Is Short. New Contracts Will Settle It"
+          "title": "Up 83% in Six Months, Why Palantir Stock Is Poised for another Big Run in 2027"
         },
         {
-          "link": "https://www.fool.com/investing/2026/12/27/prediction-palo-alto-networks-will-be-worth-more-than-palantir-by-the-end-of-2027/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 14:31:01 +0000",
+          "link": "https://finance.yahoo.com/technology/ai/articles/pltr-vs-cohr-ai-driven-171900866.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 17:19:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Prediction: Palo Alto Networks Will Be Worth More Than Palantir by the End of 2027"
+          "title": "PLTR vs. COHR: Which AI-Driven Tech Stock Is a Better Buy?"
         }
       ],
       "RYA.IR": [
@@ -1797,30 +1787,30 @@
       "SGLN.L": [],
       "SHEL.L": [
         {
-          "link": "https://www.marketbeat.com/articles/shopifys-ai-ambitions-extend-well-beyond-the-shopping-cart/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 16:10:00 +0000",
+          "link": "https://www.fool.com/earnings/takeaways/2026/12/28/hornbeck-offshore-services-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 16:17:03 +0000",
           "source": "Yahoo Finance",
-          "title": "Shopify\u2019s AI Ambitions Extend Well Beyond the Shopping Cart"
+          "title": "Hornbeck Offshore Signs Five-Year Shell Agreements"
         },
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/investors-undervaluing-omv-omvky-now-134003669.html?.tsrc=rss",
-          "published": "Fri, 25 Dec 2026 13:40:03 +0000",
+          "link": "https://finance.yahoo.com/energy/articles/bp-takes-step-further-toward-155000150.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 15:50:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Are Investors Undervaluing OMV (OMVKY) Right Now?"
+          "title": "BP Takes Step Further Toward Deepwater Exploration Offshore Gabon"
         }
       ],
       "SMCI": [
         {
-          "link": "https://247wallst.com/investing/2026/12/26/super-micro-wants-permission-to-issue-more-than-double-its-share-count/?.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 13:33:42 +0000",
+          "link": "https://www.tikr.com/blog/super-micro-falls-4-as-trump-lets-chip-bill-become-law-bad-and-dangerous?ref=yahoofinance&tlnk=yf-261228-pq9q44xm&.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 16:03:41 +0000",
           "source": "Yahoo Finance",
-          "title": "Super Micro Wants Permission to Issue More Than Double Its Share Count"
+          "title": "Super Micro Falls 4% as Trump Lets Chip Bill Become Law: \u201cBad and Dangerous\u201d"
         },
         {
-          "link": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-to-lose-from-singapores-megaspeed-charges?ref=yahoofinance&tlnk=yf-261226-r4rffw9x&.tsrc=rss",
-          "published": "Sat, 26 Dec 2026 05:46:31 +0000",
+          "link": "https://finance.yahoo.com/technology/ai/articles/vrt-rides-strong-ai-infrastructure-152900856.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 15:29:00 +0000",
           "source": "Yahoo Finance",
-          "title": "Forget Nvidia: Super Micro Has More to Lose From Singapore\u2019s Megaspeed Charges"
+          "title": "VRT Rides on Strong AI Infrastructure Demand: Can It Beat APH & SMCI?"
         }
       ],
       "STM": [
@@ -1867,79 +1857,79 @@
       ],
       "TSLA": [
         {
-          "link": "https://www.tikr.com/blog/tesla-sold-its-first-cybercab-for-29990-now-january-2-deliveries-have-to-clear-477000?ref=yahoofinance&tlnk=yf-261227-386gqwwf&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 17:20:31 +0000",
+          "link": "https://www.fool.com/investing/2026/12/28/should-you-buy-tesla-stock-before-earnings/?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 01:50:01 +0000",
           "source": "Yahoo Finance",
-          "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000"
+          "title": "Should You Buy Tesla Stock Before Earnings?"
         },
         {
-          "link": "https://www.tikr.com/blog/trumps-energy-department-moves-to-block-risky-foreign-grid-batteries-and-inverters-thats-good-news-for-tesla-and-ge-vernova?ref=yahoofinance&tlnk=yf-261227-hwh8w9h8&.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 13:10:10 +0000",
+          "link": "https://stocktwits.com/news-articles/markets/equity/alphabet-s-waymo-robotaxis-get-green-light-in-pennsylvania-ahead-of-tesla-or-zoox/cNdwBv4Raaj?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 00:23:21 +0000",
           "source": "Yahoo Finance",
-          "title": "Trump\u2019s Energy Department Moves to Block Risky Foreign Grid Batteries and Inverters. That\u2019s Good News for Tesla and GE Vernova"
+          "title": "Alphabet\u2019s Waymo Robotaxis Get Green Light In Pennsylvania Ahead Of Tesla Or Zoox"
         }
       ],
       "TTE.PA": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-institutional-money-rotating-european-170846594.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 17:08:46 +0000",
+          "source": "Yahoo Finance",
+          "title": "Why Institutional Money Is Rotating Into European Value Stocks Like Santander and TotalEnergies"
+        },
         {
           "link": "https://investorshub.advfn.com/market-news/article/42228/oil-majors-face-growing-investor-interest-in-new-projects-as-combined-cash-holdings-reach-138-6-billion?.tsrc=rss",
           "published": "Fri, 25 Dec 2026 11:14:00 +0000",
           "source": "Yahoo Finance",
           "title": "Oil Majors Face Growing Investor Interest in New Projects as Combined Cash Holdings Reach $138.6 Billion"
-        },
-        {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-tte-upgraded-buy-does-160005180.html?.tsrc=rss",
-          "published": "Wed, 23 Dec 2026 16:00:05 +0000",
-          "source": "Yahoo Finance",
-          "title": "TotalEnergies (TTE) Upgraded to Buy: What Does It Mean for the Stock?"
         }
       ],
       "UBER": [
         {
-          "link": "https://www.fool.com/investing/2026/12/27/billionaire-bill-ackman-s-largest-outside-holding-is-uber-stock-here-s-why/?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 13:50:02 +0000",
+          "link": "https://www.tikr.com/blog/uber-will-buy-100-of-rivians-500k-car-capacity-if-it-solves-autonomy-per-jason-calacanis-time-to-buy-rivian?ref=yahoofinance&tlnk=yf-261228-pr9mx5p4&.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 01:13:46 +0000",
           "source": "Yahoo Finance",
-          "title": "Billionaire Bill Ackman's Largest Outside Holding Is Uber Stock. Here's Why."
+          "title": "Uber Will Buy \u201c100%+ of Rivian\u2019s 500k Car Capacity\u201d if It Solves Autonomy, per Jason Calacanis. Time to Buy Rivian?"
         },
         {
-          "link": "https://stocktwits.com/news-articles/markets/equity/tesla-uber-lyft-robotaxi-traffic-overcrowding-ark-elon-musk-boring-company/cNdAJMHRaBn?.tsrc=rss",
-          "published": "Sun, 27 Dec 2026 09:17:08 +0000",
+          "link": "https://247wallst.com/investing/2026/12/28/believe-the-exponential-says-elon-musk-as-longtime-bear-whitney-tilson-turns-bullish-on-tesla-the-stock-just-fell-3-anyway/?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 15:57:19 +0000",
           "source": "Yahoo Finance",
-          "title": "Tesla, Uber And Lyft\u2019s Robotaxis Could Leave You Stuck In More Traffic \u2014 Why ARK Invest Sees Elon Musk\u2019s Tunnels Winning"
+          "title": "\u2018Believe the Exponential,\u2019 Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla. The Stock Just Fell 3% Anyway"
         }
       ],
       "UCG.MI": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/unicredit-stock-2-italian-bank-060717540.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 06:07:17 +0000",
+          "source": "Yahoo Finance",
+          "title": "UniCredit Stock And 2 Italian Bank Shares Tied to Sovereign Spreads"
+        },
         {
           "link": "https://app.moby.co/home/news/news-unicredit-is-finally-getting-the-commerzbank-it-wants?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
           "published": "Tue, 22 Dec 2026 17:01:21 +0000",
           "source": "Yahoo Finance",
           "title": "UniCredit Is Finally Getting the Commerzbank It Wants"
-        },
-        {
-          "link": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit?.tsrc=rss",
-          "published": "Tue, 22 Dec 2026 16:40:20 +0000",
-          "source": "Yahoo Finance",
-          "title": "Commerzbank CEO to step down amid takeover by UniCredit"
         }
       ],
       "UNH": [
         {
-          "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-outperforms-broader-214504884.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 21:45:04 +0000",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-stock-may-look-210740027.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 21:07:40 +0000",
           "source": "Yahoo Finance",
-          "title": "UnitedHealth Group (UNH) Outperforms Broader Market: What You Need to Know"
+          "title": "UnitedHealth (UNH) Stock May Look Reasonable After Higher Bid News"
         },
         {
-          "link": "https://finance.yahoo.com/healthcare/articles/unitedhealth-vs-cvs-health-stock-152700494.html?.tsrc=rss",
-          "published": "Thu, 24 Dec 2026 15:27:00 +0000",
+          "link": "https://finance.yahoo.com/healthcare/articles/surgery-partners-says-unitedhealth-proposal-202857522.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 20:28:57 +0000",
           "source": "Yahoo Finance",
-          "title": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?"
+          "title": "Surgery Partners Says UnitedHealth Proposal Could Lead to Superior Offer to HealthSpan Deal"
         }
       ]
     },
     "source": "Yahoo Finance RSS"
   },
   "prediction": {
-    "confidence": 78.3,
+    "confidence": 78.61,
     "expected_market": "Late Cycle",
     "next_day_bias": "Neutral",
     "stance": "Neutral"
@@ -2031,26 +2021,26 @@
       "contributions": [
         {
           "label": "VIX fear",
-          "points": 12,
-          "value": 14.82,
+          "points": 8,
+          "value": 15.43,
           "why": "VIX shows whether fear is spreading into broad market pricing."
         },
         {
           "label": "Oil shock",
           "points": 6,
-          "value": -1.5,
+          "value": -2.01,
           "why": "A fast oil move can lift inflation fear and hurt growth-stock multiples."
         },
         {
           "label": "Gold bid",
           "points": 6,
-          "value": -2.23,
+          "value": -0.48,
           "why": "Gold rising quickly can mean investors are paying for safety."
         },
         {
           "label": "Dollar bid",
           "points": 6,
-          "value": 0.01,
+          "value": 0.05,
           "why": "A stronger dollar often tightens global financial conditions."
         },
         {
@@ -2068,11 +2058,11 @@
       ],
       "evidence": [
         {
-          "display": "14.82",
+          "display": "15.43",
           "field": "close",
           "label": "VIX level",
           "symbol": "^VIX",
-          "value": 14.82
+          "value": 15.43
         },
         {
           "display": "2.93%",
@@ -2089,32 +2079,32 @@
           "value": 2.0153151377309664
         },
         {
-          "display": "-1.92%",
+          "display": "-2.24%",
           "field": "return_5d",
           "label": "Brent oil 5-day return",
           "symbol": "BZ=F",
-          "value": -1.9183603873138333
+          "value": -2.2403696916414417
         },
         {
-          "display": "-1.08%",
+          "display": "-1.78%",
           "field": "return_5d",
           "label": "WTI oil 5-day return",
           "symbol": "CL=F",
-          "value": -1.0796282399796686
+          "value": -1.7817902909009087
         },
         {
-          "display": "-2.23%",
+          "display": "-0.48%",
           "field": "return_5d",
           "label": "Gold 5-day return",
           "symbol": "GC=F",
-          "value": -2.225140465360742
+          "value": -0.48405768790056314
         },
         {
-          "display": "0.01%",
+          "display": "0.05%",
           "field": "return_5d",
           "label": "Dollar 5-day return",
           "symbol": "DX-Y.NYB",
-          "value": 0.009424799356194669
+          "value": 0.05362592855746584
         },
         {
           "display": "-1.13%",
@@ -2141,26 +2131,26 @@
       "contributions": [
         {
           "label": "VIX calm",
-          "points": 12,
-          "value": 14.82,
+          "points": 8,
+          "value": 15.43,
           "why": "Lower fear makes it easier for money to stay in AI and growth stocks."
         },
         {
           "label": "Dollar move",
           "points": -6,
-          "value": 2.31,
+          "value": 2.25,
           "why": "A stronger dollar can pull money away from risk assets."
         },
         {
           "label": "10Y yield level",
           "points": -7,
-          "value": 5.03,
+          "value": 5.04,
           "why": "Lower or stable yields are friendlier to growth stocks."
         },
         {
           "label": "10Y 20-day move",
-          "points": -5,
-          "value": 3.71,
+          "points": 2,
+          "value": 2.03,
           "why": "Falling yields usually give AI stocks more breathing room."
         },
         {
@@ -2190,32 +2180,32 @@
       ],
       "evidence": [
         {
-          "display": "14.82",
+          "display": "15.43",
           "field": "close",
           "label": "VIX level",
           "symbol": "^VIX",
-          "value": 14.82
+          "value": 15.43
         },
         {
-          "display": "2.31%",
+          "display": "2.25%",
           "field": "return_20d",
           "label": "Dollar 20-day return",
           "symbol": "DX-Y.NYB",
-          "value": 2.3053921540540534
+          "value": 2.246897370504808
         },
         {
-          "display": "5.03",
+          "display": "5.04",
           "field": "close",
           "label": "10Y Treasury yield proxy",
           "symbol": "^TNX",
-          "value": 5.028
+          "value": 5.036
         },
         {
-          "display": "3.71%",
+          "display": "2.03%",
           "field": "return_20d",
           "label": "10Y yield 20-day change",
           "symbol": "^TNX",
-          "value": 3.712871287128716
+          "value": 2.0259319286871857
         },
         {
           "display": "True",
@@ -2264,38 +2254,38 @@
         "This asks whether today's funding environment is friendly to AI and growth stocks.",
         "It combines fear, the dollar, rates, credit, broad-market trend, and chip-stock trend."
       ],
-      "score": 58.07
+      "score": 58.63
     },
     "macro_risk": {
       "contributions": [],
       "evidence": [
         {
-          "display": "5.03",
+          "display": "5.04",
           "field": "close",
           "label": "10Y Treasury yield proxy",
           "symbol": "^TNX",
-          "value": 5.028
+          "value": 5.036
         },
         {
-          "display": "3.71%",
+          "display": "2.03%",
           "field": "return_20d",
           "label": "10Y yield 20-day change",
           "symbol": "^TNX",
-          "value": 3.712871287128716
+          "value": 2.0259319286871857
         },
         {
-          "display": "2.31%",
+          "display": "2.25%",
           "field": "return_20d",
           "label": "Dollar 20-day return",
           "symbol": "DX-Y.NYB",
-          "value": 2.3053921540540534
+          "value": 2.246897370504808
         }
       ],
       "reasoning": [
         "Rates and the dollar can push growth stocks around.",
         "If rates rise fast, AI stocks can fall even when company news is still good."
       ],
-      "score": 44.22
+      "score": 46.64
     },
     "market_breadth": {
       "contributions": [],
