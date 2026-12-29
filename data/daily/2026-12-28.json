@@ -1,12 +1,22 @@
 {
   "backtest": {
-    "actual_nasdaq_return": null,
-    "actual_nvda_return": null,
-    "actual_soxx_return": null,
-    "actual_sp500_return": null,
-    "actual_vix_return": null,
-    "filled_next_day": false,
-    "prediction_correct": null
+    "actual_nasdaq_return": -0.5820224997338697,
+    "actual_nvda_return": -1.2266513404306734,
+    "actual_soxx_return": -1.8512025674833343,
+    "actual_sp500_return": -0.3127619143261984,
+    "actual_vix_return": 0.7777057679844601,
+    "direction_correct": true,
+    "evaluated_on": "2026-12-29",
+    "evaluation_notes": [
+      "Prediction is evaluated against next-session SPY return and stored as a continuous score-vs-return record.",
+      "Neutral is correct when SPY is roughly flat; Cautious is correct when downside is contained."
+    ],
+    "expected_sp500_return": 0.39,
+    "filled_next_day": true,
+    "prediction_correct": true,
+    "score_at_prediction": 59.87,
+    "score_bucket": "45-59",
+    "sp500_return_error": -0.7028
   },
   "confidence": 77.9,
   "date": "2026-12-28",
