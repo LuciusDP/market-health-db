@@ -1,0 +1,2367 @@
+{
+  "backtest": {
+    "actual_nasdaq_return": null,
+    "actual_nvda_return": null,
+    "actual_soxx_return": null,
+    "actual_sp500_return": null,
+    "actual_vix_return": null,
+    "filled_next_day": false,
+    "prediction_correct": null
+  },
+  "confidence": 71.82,
+  "date": "2026-12-31",
+  "indicators": {
+    "AAPL": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 337.329987,
+      "date": "2026-12-31",
+      "distance_from_200d": 7.406073526013834,
+      "distance_from_50d": -2.3985921618476125,
+      "group": "portfolio_mega_cap",
+      "name": "Apple",
+      "return_1d": -0.779464649173145,
+      "return_20d": -3.8809017051693373,
+      "return_5d": -1.489357271341596,
+      "return_63d": 2.1221784486096906,
+      "sma_200": 314.069750365,
+      "sma_50": 345.62000126,
+      "volume": 25311664,
+      "volume_ratio_20d": 0.6281050226383103,
+      "volume_sma_20": 40298458.2
+    },
+    "AEM": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 165.779999,
+      "date": "2026-12-31",
+      "distance_from_200d": -7.8630690817526165,
+      "distance_from_50d": -4.319862684243214,
+      "group": "portfolio_safe_haven",
+      "name": "Agnico Eagle Mines",
+      "return_1d": 1.1840838912129836,
+      "return_20d": -4.937209730702497,
+      "return_5d": -2.631267550548211,
+      "return_63d": -8.200895580063028,
+      "sma_200": 179.927850155,
+      "sma_50": 173.26480046,
+      "volume": 937186,
+      "volume_ratio_20d": 0.5488678611338882,
+      "volume_sma_20": 1707489.3
+    },
+    "AENA.MC": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 27.799999,
+      "date": "2026-12-31",
+      "distance_from_200d": 5.7649465863717,
+      "distance_from_50d": -1.0774764065111242,
+      "group": "portfolio_travel",
+      "name": "Aena",
+      "return_1d": -1.067619217081861,
+      "return_20d": -2.592859054209562,
+      "return_5d": -1.905437544107269,
+      "return_63d": 8.593746093749989,
+      "sma_200": 26.28470008,
+      "sma_50": 28.102800039999998,
+      "volume": 749013,
+      "volume_ratio_20d": 0.5916971946969527,
+      "volume_sma_20": 1265872.15
+    },
+    "AIR.PA": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 209.449997,
+      "date": "2026-12-31",
+      "distance_from_200d": 9.487141726664072,
+      "distance_from_50d": 4.779064392447441,
+      "group": "portfolio_travel_industrial",
+      "name": "Airbus",
+      "return_1d": -0.04772417015904695,
+      "return_20d": 3.3810418544607534,
+      "return_5d": -0.4278625977315209,
+      "return_63d": 10.644476323648021,
+      "sma_200": 191.301000005,
+      "sma_50": 199.8968002,
+      "volume": 189571,
+      "volume_ratio_20d": 0.2267367736533187,
+      "volume_sma_20": 836084.05
+    },
+    "AMD": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 466.369995,
+      "date": "2026-12-31",
+      "distance_from_200d": 0.5844028708716698,
+      "distance_from_50d": -2.8758039140170166,
+      "group": "ai_stock",
+      "name": "AMD",
+      "return_1d": -1.412111440535535,
+      "return_20d": 1.8831228836701186,
+      "return_5d": -4.3579016894087825,
+      "return_63d": -24.257383894154373,
+      "sma_200": 463.6603506,
+      "sma_50": 480.17900152,
+      "volume": 15312884,
+      "volume_ratio_20d": 0.6850576428500508,
+      "volume_sma_20": 22352694.2
+    },
+    "AMZN": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 270.019989,
+      "date": "2026-12-31",
+      "distance_from_200d": 7.10102154902057,
+      "distance_from_50d": 4.295413484663335,
+      "group": "hyperscaler",
+      "name": "Amazon",
+      "return_1d": -0.6695140622353324,
+      "return_20d": 2.876514638333849,
+      "return_5d": -1.1784515875586044,
+      "return_63d": 8.778146618509396,
+      "sma_200": 252.11709944,
+      "sma_50": 258.89919794,
+      "volume": 23142523,
+      "volume_ratio_20d": 0.6571624818799712,
+      "volume_sma_20": 35215831.15
+    },
+    "ASML": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 1354.290039,
+      "date": "2026-12-31",
+      "distance_from_200d": -14.91104361598532,
+      "distance_from_50d": -4.432720080070196,
+      "group": "ai_stock",
+      "name": "ASML",
+      "return_1d": -0.9783065044597805,
+      "return_20d": 3.266620122813957,
+      "return_5d": -0.7853401016451156,
+      "return_63d": -25.114872269765787,
+      "sma_200": 1591.61669922,
+      "sma_50": 1417.1063989,
+      "volume": 624522,
+      "volume_ratio_20d": 0.4133550066250299,
+      "volume_sma_20": 1510861.1
+    },
+    "AVGO": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 386.850006,
+      "date": "2026-12-31",
+      "distance_from_200d": 4.337892976165825,
+      "distance_from_50d": 12.808728403470383,
+      "group": "ai_stock",
+      "name": "Broadcom",
+      "return_1d": -1.7374065801142646,
+      "return_20d": 13.659073642279074,
+      "return_5d": -3.2027994976023932,
+      "return_63d": 12.574202396074273,
+      "sma_200": 370.766549875,
+      "sma_50": 342.92559758,
+      "volume": 14028136,
+      "volume_ratio_20d": 0.43943558723637816,
+      "volume_sma_20": 31923076.8
+    },
+    "BABA": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 82.184998,
+      "date": "2026-12-31",
+      "distance_from_200d": -26.975180628157958,
+      "distance_from_50d": -9.856898913244516,
+      "group": "portfolio_global_consumer",
+      "name": "Alibaba",
+      "return_1d": 0.7415984128070985,
+      "return_20d": -6.861967517270351,
+      "return_5d": -3.4480790608054868,
+      "return_63d": -23.513261708141332,
+      "sma_200": 112.543925075,
+      "sma_50": 91.17170034,
+      "volume": 7417164,
+      "volume_ratio_20d": 0.8938794198389264,
+      "volume_sma_20": 8297723.2
+    },
+    "BARC.L": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 408.600006,
+      "date": "2026-12-31",
+      "distance_from_200d": -9.877047408095319,
+      "distance_from_50d": -1.1161325240693465,
+      "group": "portfolio_uk_financial",
+      "name": "Barclays",
+      "return_1d": -0.3779076003107229,
+      "return_20d": -1.6014434677904865,
+      "return_5d": 1.276488746268778,
+      "return_63d": -6.914228310808202,
+      "sma_200": 453.3806253,
+      "sma_50": 413.21199952,
+      "volume": 9122839,
+      "volume_ratio_20d": 0.2896140362638823,
+      "volume_sma_20": 31499989.15
+    },
+    "BP.L": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 582.400024,
+      "date": "2026-12-31",
+      "distance_from_200d": 5.690054264390065,
+      "distance_from_50d": 1.9743560606588106,
+      "group": "portfolio_energy",
+      "name": "BP",
+      "return_1d": 1.1638026507458266,
+      "return_20d": 2.1396021997979187,
+      "return_5d": 2.8248586373647466,
+      "return_63d": 4.541383789253661,
+      "sma_200": 551.04525024,
+      "sma_50": 571.12400264,
+      "volume": 15948987,
+      "volume_ratio_20d": 0.5267447125788992,
+      "volume_sma_20": 30278399.8
+    },
+    "BZ=F": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 90.160004,
+      "date": "2026-12-31",
+      "distance_from_200d": -6.131876552539395,
+      "distance_from_50d": -5.874291793624997,
+      "group": "event_risk",
+      "name": "Brent Crude Oil Futures",
+      "return_1d": 3.5964667769328607,
+      "return_20d": -5.423264336027178,
+      "return_5d": -0.540538322326789,
+      "return_63d": -11.87566634494509,
+      "sma_200": 96.049649965,
+      "sma_50": 95.78680014,
+      "volume": 0,
+      "volume_ratio_20d": 0.0,
+      "volume_sma_20": 19450.95
+    },
+    "CL=F": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 80.699997,
+      "date": "2026-12-31",
+      "distance_from_200d": -9.53361394968143,
+      "distance_from_50d": -6.764273189389868,
+      "group": "event_risk",
+      "name": "WTI Crude Oil Futures",
+      "return_1d": 5.6835986683656525,
+      "return_20d": -7.230717490072824,
+      "return_5d": -0.725801442664531,
+      "return_63d": -13.104345436491482,
+      "sma_200": 89.204400135,
+      "sma_50": 86.55480014,
+      "volume": 0,
+      "volume_ratio_20d": 0.0,
+      "volume_sma_20": 168852.55
+    },
+    "CRCL": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 43.875,
+      "date": "2026-12-31",
+      "distance_from_200d": -45.44947613327878,
+      "distance_from_50d": -23.204024801813205,
+      "group": "portfolio_fintech",
+      "name": "Circle Internet Group",
+      "return_1d": 1.141076506660288,
+      "return_20d": -12.92915088170572,
+      "return_5d": -6.290046988466469,
+      "return_63d": -47.08117490863949,
+      "sma_200": 80.43002503,
+      "sma_50": 57.13190032,
+      "volume": 7530731,
+      "volume_ratio_20d": 0.749767633175164,
+      "volume_sma_20": 10044086.55
+    },
+    "DBK.DE": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 31.25,
+      "date": "2026-12-30",
+      "distance_from_200d": 3.6222182443706563,
+      "distance_from_50d": 2.713949182349573,
+      "group": "portfolio_eu_financial",
+      "name": "Deutsche Bank",
+      "return_1d": 0.6603317764535266,
+      "return_20d": 2.5598983445979107,
+      "return_5d": 5.006720430107525,
+      "return_63d": -1.9300172603169519,
+      "sma_200": 30.157625005,
+      "sma_50": 30.42429996,
+      "volume": 2136242,
+      "volume_ratio_20d": 0.42128258363060034,
+      "volume_sma_20": 5070805.4
+    },
+    "DX-Y.NYB": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 107.490997,
+      "date": "2026-12-31",
+      "distance_from_200d": 6.440793308711834,
+      "distance_from_50d": 3.268135223806734,
+      "group": "liquidity",
+      "name": "US Dollar Index",
+      "return_1d": 0.458875700934569,
+      "return_20d": 2.5286160827400206,
+      "return_5d": 1.0538629015550471,
+      "return_63d": 5.280116655829903,
+      "sma_200": 100.986655265,
+      "sma_50": 104.08922052,
+      "volume": 0,
+      "volume_ratio_20d": null,
+      "volume_sma_20": 0
+    },
+    "EZJ.L": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 695.0,
+      "date": "2026-12-31",
+      "distance_from_200d": 20.400109523686805,
+      "distance_from_50d": 0.7684504013981241,
+      "group": "portfolio_travel",
+      "name": "easyJet",
+      "return_1d": -0.1436781609195359,
+      "return_20d": 0.607992483057207,
+      "return_5d": -0.1436781609195359,
+      "return_63d": 2.6284683527146857,
+      "sma_200": 577.24199982,
+      "sma_50": 689.6999976,
+      "volume": 1183216,
+      "volume_ratio_20d": 0.4859935968169986,
+      "volume_sma_20": 2434632.9
+    },
+    "GC=F": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 3587.800049,
+      "date": "2026-12-31",
+      "distance_from_200d": -15.603406217862059,
+      "distance_from_50d": -5.647127680524145,
+      "group": "safe_haven",
+      "name": "Gold Futures",
+      "return_1d": 1.5338450729236897,
+      "return_20d": -2.492185106672107,
+      "return_5d": -0.8511592374361276,
+      "return_63d": -14.622939450175654,
+      "sma_200": 4251.11949217,
+      "sma_50": 3802.53399902,
+      "volume": 0,
+      "volume_ratio_20d": 0.0,
+      "volume_sma_20": 116356.5
+    },
+    "GFS": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 37.540001,
+      "date": "2026-12-31",
+      "distance_from_200d": -30.278739118269016,
+      "distance_from_50d": -5.713924163541206,
+      "group": "portfolio_chip",
+      "name": "GlobalFoundries",
+      "return_1d": -1.2105236842105405,
+      "return_20d": -5.749437321143002,
+      "return_5d": -1.3144058539851233,
+      "return_63d": -22.884139276910442,
+      "sma_200": 53.842974905,
+      "sma_50": 39.814999900000004,
+      "volume": 1994992,
+      "volume_ratio_20d": 0.6282905867268719,
+      "volume_sma_20": 3175269.6
+    },
+    "GOOGL": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 281.25,
+      "date": "2026-12-31",
+      "distance_from_200d": -15.662538600273823,
+      "distance_from_50d": -2.316073389447193,
+      "group": "hyperscaler",
+      "name": "Alphabet",
+      "return_1d": -0.2836334104009852,
+      "return_20d": -3.5593062517692564,
+      "return_5d": -2.8228915185626757,
+      "return_63d": -16.848980512327937,
+      "sma_200": 333.481699985,
+      "sma_50": 287.91840148,
+      "volume": 18715980,
+      "volume_ratio_20d": 0.6307910554973031,
+      "volume_sma_20": 29670649
+    },
+    "HYG": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 75.595001,
+      "date": "2026-12-31",
+      "distance_from_200d": -3.9001503600830323,
+      "distance_from_50d": -1.35412078090269,
+      "group": "credit",
+      "name": "High Yield Corporate Bond ETF",
+      "return_1d": -0.637488153588639,
+      "return_20d": -0.9629254300294599,
+      "return_5d": -0.793958036507536,
+      "return_63d": -1.697010358985429,
+      "sma_200": 78.662975315,
+      "sma_50": 76.63270032,
+      "volume": 37701474,
+      "volume_ratio_20d": 1.1624212104631566,
+      "volume_sma_20": 32433573.7
+    },
+    "IAG.L": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 457.299988,
+      "date": "2026-12-31",
+      "distance_from_200d": 7.479268765013614,
+      "distance_from_50d": 3.0586278358972763,
+      "group": "portfolio_travel",
+      "name": "International Consolidated Airlines",
+      "return_1d": -1.422721725665732,
+      "return_20d": 1.4418811386481156,
+      "return_5d": 0.2850850877192945,
+      "return_63d": 5.8074908151552584,
+      "sma_200": 425.477390435,
+      "sma_50": 443.72799988,
+      "volume": 3975406,
+      "volume_ratio_20d": 0.25076689141979674,
+      "volume_sma_20": 15852993.9
+    },
+    "ISP.MI": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 5.859,
+      "date": "2026-12-30",
+      "distance_from_200d": -3.5605561193123303,
+      "distance_from_50d": -0.44112449362443407,
+      "group": "portfolio_eu_financial",
+      "name": "Intesa Sanpaolo",
+      "return_1d": 0.32534246575341985,
+      "return_20d": 2.8616573033708015,
+      "return_5d": 3.497615262321152,
+      "return_63d": -11.828442437923247,
+      "sma_200": 6.075315,
+      "sma_50": 5.88496,
+      "volume": 26078933,
+      "volume_ratio_20d": 0.5510598448028162,
+      "volume_sma_20": 47325046.9
+    },
+    "IWM": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 259.959991,
+      "date": "2026-12-31",
+      "distance_from_200d": -7.3874209928194485,
+      "distance_from_50d": -4.294597538493727,
+      "group": "breadth",
+      "name": "Russell 2000 ETF",
+      "return_1d": -0.9487601014093405,
+      "return_20d": -6.1414629521556074,
+      "return_5d": -2.552760160739076,
+      "return_63d": -6.83105109003499,
+      "sma_200": 280.696201085,
+      "sma_50": 271.62520016,
+      "volume": 24740486,
+      "volume_ratio_20d": 1.090738571267143,
+      "volume_sma_20": 22682324.3
+    },
+    "JNK": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 90.470001,
+      "date": "2026-12-31",
+      "distance_from_200d": -4.36216083340909,
+      "distance_from_50d": -1.5613941947568266,
+      "group": "credit",
+      "name": "High Yield Bond ETF",
+      "return_1d": -0.6588327660041693,
+      "return_20d": -1.114872688050561,
+      "return_5d": -0.8547934246575406,
+      "return_63d": -1.9826673245070259,
+      "sma_200": 94.596450305,
+      "sma_50": 91.90500034,
+      "volume": 3352647,
+      "volume_ratio_20d": 0.7451829700717302,
+      "volume_sma_20": 4499092.35
+    },
+    "LULU": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 98.660004,
+      "date": "2026-12-31",
+      "distance_from_200d": -16.224370324581226,
+      "distance_from_50d": -3.1837645999541864,
+      "group": "portfolio_consumer",
+      "name": "Lululemon",
+      "return_1d": 0.8174974369763222,
+      "return_20d": -5.052449040421559,
+      "return_5d": 3.341366886546915,
+      "return_63d": 2.920929450021603,
+      "sma_200": 117.766950105,
+      "sma_50": 101.90440022,
+      "volume": 2432420,
+      "volume_ratio_20d": 0.585875280693468,
+      "volume_sma_20": 4151771
+    },
+    "META": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 703.130005,
+      "date": "2026-12-31",
+      "distance_from_200d": 11.351052621929924,
+      "distance_from_50d": 8.311352580953013,
+      "group": "hyperscaler",
+      "name": "Meta",
+      "return_1d": -0.29211942797794377,
+      "return_20d": 8.79313291895032,
+      "return_5d": -3.7098363610764684,
+      "return_63d": -3.1407970768332683,
+      "sma_200": 631.45339756,
+      "sma_50": 649.17479862,
+      "volume": 11326837,
+      "volume_ratio_20d": 0.8590258299861186,
+      "volume_sma_20": 13185676.85
+    },
+    "MKS.L": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 416.100006,
+      "date": "2026-12-31",
+      "distance_from_200d": 7.942049677626684,
+      "distance_from_50d": -3.9779561481269377,
+      "group": "portfolio_uk_consumer",
+      "name": "Marks and Spencer",
+      "return_1d": -1.1638940617577198,
+      "return_20d": -4.913162638302159,
+      "return_5d": -0.8341277287779669,
+      "return_63d": 10.19597441425888,
+      "sma_200": 385.48462554,
+      "sma_50": 433.33800168,
+      "volume": 2214448,
+      "volume_ratio_20d": 0.36689088625034383,
+      "volume_sma_20": 6035712.75
+    },
+    "MSFT": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 457.309998,
+      "date": "2026-12-31",
+      "distance_from_200d": 1.2393185330961565,
+      "distance_from_50d": -6.64822441442624,
+      "group": "hyperscaler",
+      "name": "Microsoft",
+      "return_1d": -1.0515643298562471,
+      "return_20d": -4.035340293956303,
+      "return_5d": -0.6301455980341819,
+      "return_63d": -10.820981142456654,
+      "sma_200": 451.711849335,
+      "sma_50": 489.8782001,
+      "volume": 13652279,
+      "volume_ratio_20d": 0.5644776897037059,
+      "volume_sma_20": 24185683.95
+    },
+    "MU": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 680.030029,
+      "date": "2026-12-31",
+      "distance_from_200d": -16.61678884384048,
+      "distance_from_50d": -10.611424108873802,
+      "group": "ai_stock",
+      "name": "Micron",
+      "return_1d": -2.60518787137356,
+      "return_20d": -5.4870648707166625,
+      "return_5d": -11.802393756054341,
+      "return_63d": -38.032056087187925,
+      "sma_200": 815.547901755,
+      "sma_50": 760.75720216,
+      "volume": 26162443,
+      "volume_ratio_20d": 0.724832102234205,
+      "volume_sma_20": 36094487.15
+    },
+    "NDA-FI.HE": {
+      "above_200d": false,
+      "above_50d": true,
+      "close": 16.225,
+      "date": "2026-12-30",
+      "distance_from_200d": -1.5754003688641438,
+      "distance_from_50d": 0.6663526852621393,
+      "group": "portfolio_eu_financial",
+      "name": "Nordea Bank",
+      "return_1d": 0.030832307696204708,
+      "return_20d": 0.6513585203872019,
+      "return_5d": 2.9505076142132047,
+      "return_63d": -7.153075822603716,
+      "sma_200": 16.484700025,
+      "sma_50": 16.11759994,
+      "volume": 2053457,
+      "volume_ratio_20d": 0.5034883635113521,
+      "volume_sma_20": 4078459.7
+    },
+    "NVDA": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 134.850006,
+      "date": "2026-12-31",
+      "distance_from_200d": -31.615303413009034,
+      "distance_from_50d": -16.23255568068085,
+      "group": "ai_stock",
+      "name": "NVIDIA",
+      "return_1d": -1.3316690031706768,
+      "return_20d": -11.1191635175378,
+      "return_5d": -4.232648309532683,
+      "return_63d": -41.58797305038563,
+      "sma_200": 197.193250435,
+      "sma_50": 160.98140166,
+      "volume": 135548292,
+      "volume_ratio_20d": 0.5501629280858392,
+      "volume_sma_20": 246378454.6
+    },
+    "NVTS": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 6.54,
+      "date": "2026-12-31",
+      "distance_from_200d": -49.715805902351086,
+      "distance_from_50d": -16.878495170310114,
+      "group": "portfolio_ai_chip",
+      "name": "Navitas Semiconductor",
+      "return_1d": -2.533532041728759,
+      "return_20d": -20.727272727272727,
+      "return_5d": -7.7574047954866,
+      "return_63d": -46.039603960396036,
+      "sma_200": 13.006075005,
+      "sma_50": 7.868,
+      "volume": 8020222,
+      "volume_ratio_20d": 0.8712531894778428,
+      "volume_sma_20": 9205386.1
+    },
+    "NWG.L": {
+      "above_200d": false,
+      "above_50d": true,
+      "close": 599.400024,
+      "date": "2026-12-31",
+      "distance_from_200d": -4.649375336003381,
+      "distance_from_50d": 0.5468556390382018,
+      "group": "portfolio_financial",
+      "name": "NatWest Group",
+      "return_1d": -0.23301664912815934,
+      "return_20d": 0.43566287739269516,
+      "return_5d": 1.6276765336251664,
+      "return_63d": -7.982805969316331,
+      "sma_200": 628.627265015,
+      "sma_50": 596.1399988,
+      "volume": 3772056,
+      "volume_ratio_20d": 0.19114953350007877,
+      "volume_sma_20": 19733534.95
+    },
+    "ORCL": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 111.010002,
+      "date": "2026-12-31",
+      "distance_from_200d": -24.583880148667802,
+      "distance_from_50d": -3.913732892651922,
+      "group": "hyperscaler",
+      "name": "Oracle",
+      "return_1d": -2.124842216978351,
+      "return_20d": 3.5637652101172534,
+      "return_5d": -5.780001697504666,
+      "return_63d": -19.59875688280367,
+      "sma_200": 147.196650025,
+      "sma_50": 115.53160024,
+      "volume": 16371411,
+      "volume_ratio_20d": 0.4559399511496461,
+      "volume_sma_20": 35906945.55
+    },
+    "PLTR": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 210.539993,
+      "date": "2026-12-31",
+      "distance_from_200d": 31.545422120745737,
+      "distance_from_50d": 15.751529216709702,
+      "group": "portfolio_ai_software",
+      "name": "Palantir",
+      "return_1d": -1.1177930783185408,
+      "return_20d": 14.52349737866616,
+      "return_5d": 1.303946001020595,
+      "return_63d": 10.787203091509268,
+      "sma_200": 160.05117442,
+      "sma_50": 181.88959958,
+      "volume": 14308207,
+      "volume_ratio_20d": 0.8143284400147204,
+      "volume_sma_20": 17570560.35
+    },
+    "QQQ": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 662.52002,
+      "date": "2026-12-31",
+      "distance_from_200d": -3.9835799309954845,
+      "distance_from_50d": -0.980003902830906,
+      "group": "major_etf",
+      "name": "Invesco QQQ ETF",
+      "return_1d": -1.0617781382122993,
+      "return_20d": -0.5613409095346911,
+      "return_5d": -2.176415229359241,
+      "return_63d": -10.715200988179951,
+      "sma_200": 690.00700039,
+      "sma_50": 669.07700072,
+      "volume": 32917083,
+      "volume_ratio_20d": 0.7956547329953079,
+      "volume_sma_20": 41371064.15
+    },
+    "RSP": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 213.339996,
+      "date": "2026-12-31",
+      "distance_from_200d": 1.0222243100496353,
+      "distance_from_50d": -1.4943472820094894,
+      "group": "breadth",
+      "name": "S&P 500 Equal Weight ETF",
+      "return_1d": -0.9471673101688283,
+      "return_20d": -2.8594841740161137,
+      "return_5d": -1.258910499480792,
+      "return_63d": 2.076553110047863,
+      "sma_200": 211.181249925,
+      "sma_50": 216.57639954,
+      "volume": 5965526,
+      "volume_ratio_20d": 0.6870298802163931,
+      "volume_sma_20": 8683066.3
+    },
+    "RYA.IR": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 26.6,
+      "date": "2026-12-31",
+      "distance_from_200d": 8.442404219379318,
+      "distance_from_50d": 5.443416983704896,
+      "group": "portfolio_travel",
+      "name": "Ryanair",
+      "return_1d": -1.1152416356877248,
+      "return_20d": 6.485188150520416,
+      "return_5d": 1.0638297872340496,
+      "return_63d": 15.752828546562236,
+      "sma_200": 24.529150004999998,
+      "sma_50": 25.22680008,
+      "volume": 349475,
+      "volume_ratio_20d": 0.2567649830973002,
+      "volume_sma_20": 1361069.55
+    },
+    "SGLN.L": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 5426.0,
+      "date": "2026-12-31",
+      "distance_from_200d": -11.807921358541595,
+      "distance_from_50d": -3.3563454235863155,
+      "group": "portfolio_safe_haven",
+      "name": "iShares Physical Gold ETC",
+      "return_1d": 0.8175399479747325,
+      "return_20d": 0.3885291396854784,
+      "return_5d": -0.4768892149669801,
+      "return_63d": -10.69782751810402,
+      "sma_200": 6152.48,
+      "sma_50": 5614.44,
+      "volume": 82772,
+      "volume_ratio_20d": 0.5771767902019687,
+      "volume_sma_20": 143408.4
+    },
+    "SHEL.L": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 3924.0,
+      "date": "2026-12-31",
+      "distance_from_200d": 13.977492059480912,
+      "distance_from_50d": 4.576417538136801,
+      "group": "portfolio_energy",
+      "name": "Shell",
+      "return_1d": 0.9648784253184051,
+      "return_20d": 4.97592295345104,
+      "return_5d": 2.951593860684776,
+      "return_63d": 9.334076344385632,
+      "sma_200": 3442.785,
+      "sma_50": 3752.28,
+      "volume": 4077813,
+      "volume_ratio_20d": 0.4621467589171881,
+      "volume_sma_20": 8823632.15
+    },
+    "SI=F": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 42.665001,
+      "date": "2026-12-31",
+      "distance_from_200d": -31.312515053057588,
+      "distance_from_50d": -8.046276888453951,
+      "group": "safe_haven",
+      "name": "Silver Futures",
+      "return_1d": 5.936840439829183,
+      "return_20d": -3.553584103804519,
+      "return_5d": 2.903938711172871,
+      "return_63d": -29.74063004497752,
+      "sma_200": 62.11466475,
+      "sma_50": 46.3983399,
+      "volume": 0,
+      "volume_ratio_20d": 0.0,
+      "volume_sma_20": 246.65
+    },
+    "SMCI": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 25.65,
+      "date": "2026-12-31",
+      "distance_from_200d": -18.288811255451275,
+      "distance_from_50d": -4.449345897883505,
+      "group": "portfolio_ai_infra",
+      "name": "Super Micro Computer",
+      "return_1d": -1.6110471806674354,
+      "return_20d": 0.2736512900703758,
+      "return_5d": -6.386861313868608,
+      "return_63d": -38.81201998148951,
+      "sma_200": 31.39104986,
+      "sma_50": 26.84440022,
+      "volume": 16464769,
+      "volume_ratio_20d": 0.5881865172723162,
+      "volume_sma_20": 27992428.45
+    },
+    "SMH": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 431.040009,
+      "date": "2026-12-31",
+      "distance_from_200d": -18.71972088794437,
+      "distance_from_50d": -7.978287243858462,
+      "group": "ai_etf",
+      "name": "VanEck Semiconductor ETF",
+      "return_1d": -1.3954352817597826,
+      "return_20d": -5.3533009758181205,
+      "return_5d": -4.569603329762717,
+      "return_63d": -30.23097547864545,
+      "sma_200": 530.31315063,
+      "sma_50": 468.41120002,
+      "volume": 6168525,
+      "volume_ratio_20d": 0.715490669791839,
+      "volume_sma_20": 8621391.25
+    },
+    "SOXX": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 135.669998,
+      "date": "2026-12-31",
+      "distance_from_200d": -17.241439530285575,
+      "distance_from_50d": -5.919311524016169,
+      "group": "ai_etf",
+      "name": "iShares Semiconductor ETF",
+      "return_1d": -1.56001225569522,
+      "return_20d": -3.8892078807251873,
+      "return_5d": -5.212049702646215,
+      "return_63d": -29.379003022336157,
+      "sma_200": 163.934700205,
+      "sma_50": 144.2060004,
+      "volume": 18392650,
+      "volume_ratio_20d": 0.5520290033087705,
+      "volume_sma_20": 33318267.5
+    },
+    "SPY": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 723.369995,
+      "date": "2026-12-31",
+      "distance_from_200d": -2.0270308361981737,
+      "distance_from_50d": -1.6833052553376193,
+      "group": "major_etf",
+      "name": "SPDR S&P 500 ETF",
+      "return_1d": -0.8552500826863096,
+      "return_20d": -2.0964716339321066,
+      "return_5d": -1.5072717948170888,
+      "return_63d": -5.316822933766452,
+      "sma_200": 738.336299465,
+      "sma_50": 735.75499754,
+      "volume": 52342234,
+      "volume_ratio_20d": 1.0052294532557018,
+      "volume_sma_20": 52069936.7
+    },
+    "STM": {
+      "above_200d": false,
+      "above_50d": true,
+      "close": 44.209999,
+      "date": "2026-12-31",
+      "distance_from_200d": -15.97110015212716,
+      "distance_from_50d": 0.29446091415696873,
+      "group": "portfolio_chip",
+      "name": "STMicroelectronics",
+      "return_1d": -0.15808491775257671,
+      "return_20d": 4.34269540577521,
+      "return_5d": -2.3630742571350227,
+      "return_63d": -17.36448785046728,
+      "sma_200": 52.61284996,
+      "sma_50": 44.08020004,
+      "volume": 4340836,
+      "volume_ratio_20d": 0.5782001798522245,
+      "volume_sma_20": 7507496.8
+    },
+    "STMPA.PA": {
+      "above_200d": false,
+      "above_50d": true,
+      "close": 41.814999,
+      "date": "2026-12-31",
+      "distance_from_200d": -10.390445961000117,
+      "distance_from_50d": 4.078511627995329,
+      "group": "portfolio_chip",
+      "name": "STMicroelectronics Paris",
+      "return_1d": -0.688756679729241,
+      "return_20d": 6.998456653098439,
+      "return_5d": -0.25047472569058593,
+      "return_63d": -16.934845053635282,
+      "sma_200": 46.66354994,
+      "sma_50": 40.176399860000004,
+      "volume": 985066,
+      "volume_ratio_20d": 0.47475787524758045,
+      "volume_sma_20": 2074880.8
+    },
+    "SWKS": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 76.510002,
+      "date": "2026-12-31",
+      "distance_from_200d": 5.70468426755788,
+      "distance_from_50d": -6.246245515140214,
+      "group": "portfolio_chip",
+      "name": "Skyworks Solutions",
+      "return_1d": -1.353785491330195,
+      "return_20d": -1.0219934920313034,
+      "return_5d": -2.060933100578599,
+      "return_63d": -7.996635016996878,
+      "sma_200": 72.380900175,
+      "sma_50": 81.6074006,
+      "volume": 1497894,
+      "volume_ratio_20d": 0.5875431181456705,
+      "volume_sma_20": 2549419.7
+    },
+    "TLT": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 77.790001,
+      "date": "2026-12-31",
+      "distance_from_200d": -6.2968636828482865,
+      "distance_from_50d": -3.7159505149719663,
+      "group": "safe_haven",
+      "name": "20+ Year Treasury Bond ETF",
+      "return_1d": -1.7430807564249307,
+      "return_20d": -2.518799404055161,
+      "return_5d": -2.62861187418465,
+      "return_63d": 0.10294942868291912,
+      "sma_200": 83.017499795,
+      "sma_50": 80.79219914000001,
+      "volume": 54349733,
+      "volume_ratio_20d": 1.6770785496213407,
+      "volume_sma_20": 32407386.65
+    },
+    "TSLA": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 389.98999,
+      "date": "2026-12-31",
+      "distance_from_200d": 2.9675320881575873,
+      "distance_from_50d": 1.364028820283214,
+      "group": "portfolio_consumer_ai",
+      "name": "Tesla",
+      "return_1d": 0.6321878885026333,
+      "return_20d": -8.149039385280288,
+      "return_5d": -1.0227904960425804,
+      "return_63d": 10.132446561765263,
+      "sma_200": 378.750448895,
+      "sma_50": 384.74199826,
+      "volume": 23488950,
+      "volume_ratio_20d": 0.7553887165640529,
+      "volume_sma_20": 31095182.5
+    },
+    "TSM": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 339.304993,
+      "date": "2026-12-31",
+      "distance_from_200d": -15.590182354057792,
+      "distance_from_50d": -8.252628418709273,
+      "group": "ai_stock",
+      "name": "Taiwan Semiconductor",
+      "return_1d": -0.6078305611366908,
+      "return_20d": -8.446883048766207,
+      "return_5d": -3.01415258515102,
+      "return_63d": -26.109541782851696,
+      "sma_200": 401.97337521,
+      "sma_50": 369.82530088,
+      "volume": 6824784,
+      "volume_ratio_20d": 0.575233858717857,
+      "volume_sma_20": 11864364.2
+    },
+    "TTE.PA": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 80.449997,
+      "date": "2026-12-31",
+      "distance_from_200d": 4.503045097327973,
+      "distance_from_50d": 0.6878529289601198,
+      "group": "portfolio_energy",
+      "name": "TotalEnergies",
+      "return_1d": -0.29744081553004786,
+      "return_20d": -2.188453495440734,
+      "return_5d": 1.796783522672185,
+      "return_63d": 8.044585120126047,
+      "sma_200": 76.98339979,
+      "sma_50": 79.90039976,
+      "volume": 2288652,
+      "volume_ratio_20d": 0.6873540229921995,
+      "volume_sma_20": 3329655.35
+    },
+    "UBER": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 58.369999,
+      "date": "2026-12-31",
+      "distance_from_200d": -17.587693996704434,
+      "distance_from_50d": -9.734787548354628,
+      "group": "portfolio_consumer_platform",
+      "name": "Uber",
+      "return_1d": 0.1716131800240106,
+      "return_20d": -11.734459930491159,
+      "return_5d": -4.655344582565435,
+      "return_63d": -14.010015351061378,
+      "sma_200": 70.82679982,
+      "sma_50": 64.6649993,
+      "volume": 16905929,
+      "volume_ratio_20d": 0.7548610250298943,
+      "volume_sma_20": 22396081.45
+    },
+    "UCG.MI": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 83.400002,
+      "date": "2026-12-30",
+      "distance_from_200d": 8.541884281860114,
+      "distance_from_50d": 6.751456074530027,
+      "group": "portfolio_eu_financial",
+      "name": "UniCredit",
+      "return_1d": 0.5546177826231569,
+      "return_20d": 9.391401085818508,
+      "return_5d": 4.028943595582968,
+      "return_63d": 0.6031362942548579,
+      "sma_200": 76.8367,
+      "sma_50": 78.12539994,
+      "volume": 2644881,
+      "volume_ratio_20d": 0.5524740021609494,
+      "volume_sma_20": 4787340.2
+    },
+    "UNH": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 349.950012,
+      "date": "2026-12-31",
+      "distance_from_200d": -7.244420616234748,
+      "distance_from_50d": -5.900248949104325,
+      "group": "portfolio_defensive",
+      "name": "UnitedHealth Group",
+      "return_1d": 0.1287587982832683,
+      "return_20d": -2.5887231732776628,
+      "return_5d": 1.051085449747835,
+      "return_63d": -4.175793948221451,
+      "sma_200": 377.281899725,
+      "sma_50": 371.8926013,
+      "volume": 2537061,
+      "volume_ratio_20d": 0.4755692215363645,
+      "volume_sma_20": 5334788.05
+    },
+    "USO": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 136.259995,
+      "date": "2026-12-31",
+      "distance_from_200d": 0.6825181482744913,
+      "distance_from_50d": -5.0035943891562855,
+      "group": "energy",
+      "name": "United States Oil Fund",
+      "return_1d": 4.5660326078740265,
+      "return_20d": -6.3247707667166475,
+      "return_5d": -0.8801964000858531,
+      "return_63d": -9.172116139924913,
+      "sma_200": 135.33630019,
+      "sma_50": 143.43700072,
+      "volume": 3822400,
+      "volume_ratio_20d": 1.6319490400174193,
+      "volume_sma_20": 2342230
+    },
+    "XLE": {
+      "above_200d": true,
+      "above_50d": false,
+      "close": 62.77,
+      "date": "2026-12-31",
+      "distance_from_200d": 3.762356657382271,
+      "distance_from_50d": -0.4011244826972904,
+      "group": "energy",
+      "name": "Energy Select Sector SPDR Fund",
+      "return_1d": 0.15956917694492923,
+      "return_20d": -1.3670631893001772,
+      "return_5d": 1.9986983750617915,
+      "return_63d": 0.11164114654480528,
+      "sma_200": 60.493999965,
+      "sma_50": 63.02279988,
+      "volume": 20599402,
+      "volume_ratio_20d": 0.7108709622664225,
+      "volume_sma_20": 28977695.1
+    },
+    "^GSPC": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 7265.609863,
+      "date": "2026-12-31",
+      "distance_from_200d": -1.8794206296781857,
+      "distance_from_50d": -1.5198918157632746,
+      "group": "major_index",
+      "name": "S&P 500",
+      "return_1d": -0.8979147142958221,
+      "return_20d": -1.8327947847898929,
+      "return_5d": -1.529186100343971,
+      "return_63d": -5.228499785486451,
+      "sma_200": 7404.776765105,
+      "sma_50": 7377.74358392,
+      "volume": 2127934000,
+      "volume_ratio_20d": 0.42320620584326285,
+      "volume_sma_20": 5028125700
+    },
+    "^IXIC": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 24493.167969,
+      "date": "2026-12-31",
+      "distance_from_200d": -3.4549503702011486,
+      "distance_from_50d": -0.9505616802638728,
+      "group": "major_index",
+      "name": "Nasdaq Composite",
+      "return_1d": -0.9569513244104266,
+      "return_20d": -0.7932347180229948,
+      "return_5d": -2.140692018047541,
+      "return_63d": -8.851098090950282,
+      "sma_200": 25369.67774414,
+      "sma_50": 24728.22500006,
+      "volume": 5697366000,
+      "volume_ratio_20d": 0.6409458939168479,
+      "volume_sma_20": 8888996800
+    },
+    "^TNX": {
+      "above_200d": true,
+      "above_50d": true,
+      "close": 5.2,
+      "date": "2026-12-31",
+      "distance_from_200d": 10.182330568180609,
+      "distance_from_50d": 4.287416118823484,
+      "group": "rates",
+      "name": "US 10Y Treasury Yield",
+      "return_1d": 2.848101265822778,
+      "return_20d": 2.4428684003152235,
+      "return_5d": 3.4208432776452025,
+      "return_63d": -0.7065113614664886,
+      "sma_200": 4.71945,
+      "sma_50": 4.98622,
+      "volume": 0,
+      "volume_ratio_20d": null,
+      "volume_sma_20": 0
+    },
+    "^VIX": {
+      "above_200d": false,
+      "above_50d": false,
+      "close": 17.9,
+      "date": "2026-12-31",
+      "distance_from_200d": -3.175204223731487,
+      "distance_from_50d": -15.68296764179098,
+      "group": "volatility",
+      "name": "CBOE Volatility Index",
+      "return_1d": 6.42092746730083,
+      "return_20d": -2.611528977776345,
+      "return_5d": 14.158163265306122,
+      "return_63d": 16.91704768125406,
+      "sma_200": 18.487000005,
+      "sma_50": 21.22939992,
+      "volume": 0,
+      "volume_ratio_20d": null,
+      "volume_sma_20": 0
+    },
+    "derived": {
+      "available_symbols": [
+        "AAPL",
+        "AEM",
+        "AENA.MC",
+        "AIR.PA",
+        "AMD",
+        "AMZN",
+        "ASML",
+        "AVGO",
+        "BABA",
+        "BARC.L",
+        "BP.L",
+        "BZ=F",
+        "CL=F",
+        "CRCL",
+        "DBK.DE",
+        "DX-Y.NYB",
+        "EZJ.L",
+        "GC=F",
+        "GFS",
+        "GOOGL",
+        "HYG",
+        "IAG.L",
+        "ISP.MI",
+        "IWM",
+        "JNK",
+        "LULU",
+        "META",
+        "MKS.L",
+        "MSFT",
+        "MU",
+        "NDA-FI.HE",
+        "NVDA",
+        "NVTS",
+        "NWG.L",
+        "ORCL",
+        "PLTR",
+        "QQQ",
+        "RSP",
+        "RYA.IR",
+        "SGLN.L",
+        "SHEL.L",
+        "SI=F",
+        "SMCI",
+        "SMH",
+        "SOXX",
+        "SPY",
+        "STM",
+        "STMPA.PA",
+        "SWKS",
+        "TLT",
+        "TSLA",
+        "TSM",
+        "TTE.PA",
+        "UBER",
+        "UCG.MI",
+        "UNH",
+        "USO",
+        "XLE",
+        "^GSPC",
+        "^IXIC",
+        "^TNX",
+        "^VIX"
+      ],
+      "unavailable_symbols": []
+    }
+  },
+  "market_health_score": 47.73,
+  "metadata": {
+    "data_source": "Yahoo Finance chart endpoint",
+    "engine_version": "1.0",
+    "fetch_errors": {
+      "market_data": {},
+      "news": {}
+    },
+    "generated_at": "2026-12-31T21:08:43+00:00"
+  },
+  "news": {
+    "errors": {},
+    "groups": {
+      "ai": [
+        {
+          "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:44:02 +0000",
+          "source": "Yahoo Finance",
+          "title": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027"
+        },
+        {
+          "link": "https://www.fool.com/investing/2026/12/31/prediction-a-usd10-000-investment-in-nvidia-on-the-first-trading-day-of-2027-will-be-worth-this-much-by-year-s-end/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:44:02 +0000",
+          "source": "Yahoo Finance",
+          "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End"
+        },
+        {
+          "link": "https://finance.yahoo.com/technology/ai/articles/tum-simforge-open-source-munich-135800976.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:42:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "/C O R R E C T I O N - SimForge, Inc/"
+        },
+        {
+          "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:37:15 +0000",
+          "source": "Yahoo Finance",
+          "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/beyond-nvidia-anthropic-6-stocks-201228939.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:12:28 +0000",
+          "source": "Yahoo Finance",
+          "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027"
+        },
+        {
+          "link": "https://www.fool.com/investing/2026/12/31/millions-of-kids-just-got-2-free-shares-of-spacex-here-s-what-parents-should-do-next/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 19:50:02 +0000",
+          "source": "Yahoo Finance",
+          "title": "Millions of Kids Just Got 2 Free Shares of SpaceX. Here's What Parents Should Do Next."
+        }
+      ],
+      "energy": [
+        {
+          "link": "https://finance.yahoo.com/markets/commodities/articles/bc-oils-200020738.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:00:20 +0000",
+          "source": "Yahoo Finance",
+          "title": "BC-OILS"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/articles/equities-fall-intraday-oil-jumps-183531461.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 18:35:31 +0000",
+          "source": "Yahoo Finance",
+          "title": "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes"
+        },
+        {
+          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-182526779.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 18:25:26 +0000",
+          "source": "Yahoo Finance",
+          "title": "Sector Update: Energy Stocks Edge Lower Thursday Afternoon"
+        },
+        {
+          "link": "https://finance.yahoo.com/energy/articles/sector-energy-175722273.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:57:22 +0000",
+          "source": "Yahoo Finance",
+          "title": "Sector Update: Energy"
+        },
+        {
+          "link": "https://finance.yahoo.com/energy/articles/oil-prices-surge-trump-reportedly-174957439.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:49:57 +0000",
+          "source": "Yahoo Finance",
+          "title": "Oil Prices Surge as Trump Reportedly Considers Major Strikes Against Iran"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-oil-174904667.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:49:04 +0000",
+          "source": "Yahoo Finance",
+          "title": "Update: US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns"
+        }
+      ],
+      "geopolitical": [
+        {
+          "link": "https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 19:31:55 +0000",
+          "source": "Yahoo Finance",
+          "title": "In 2026, geopolitics took a front seat for investors"
+        },
+        {
+          "link": "https://finance.yahoo.com/video/why-inflation-will-still-be-the-feds-biggest-headache-in-2027-183046149.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 18:30:46 +0000",
+          "source": "Yahoo Finance",
+          "title": "Why inflation will still be the Fed's biggest headache in 2027"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/chemical-companies-face-another-tough-204120607.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:41:20 +0000",
+          "source": "Yahoo Finance",
+          "title": "Chemical Companies Face Another Tough Year Following 'Turbulent' 2026, TPH Says"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-202608376.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:26:08 +0000",
+          "source": "Yahoo Finance",
+          "title": "Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban"
+        },
+        {
+          "link": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:10:24 +0000",
+          "source": "Yahoo Finance",
+          "title": "AI Boom Or Bust? Plan $1 Million For Both"
+        },
+        {
+          "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:00:37 +0000",
+          "source": "Yahoo Finance",
+          "title": "Sector Update: Energy Stocks Mixed Late Afternoon"
+        }
+      ],
+      "macro": [
+        {
+          "link": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-advances-against-canada-182452617.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 18:24:52 +0000",
+          "source": "Yahoo Finance",
+          "title": "US Dollar Advances Against Canada's Loonie Amid Higher Rate Hike Expectations"
+        },
+        {
+          "link": "https://stocktwits.com/news-articles/markets/equity/us-weekly-treasury-wrap-iran-strike-jitters-lift-yields-to-six-week-high-with-dollar-at-multi-year-peak/cN3bgBWRagL?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:19:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak"
+        },
+        {
+          "link": "https://247wallst.com/investing/2026/12/31/the-u-s-dollar-is-heading-for-its-biggest-annual-gain-in-over-a-decade-thats-a-big-problem-for-corporate-profits/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:08:51 +0000",
+          "source": "Yahoo Finance",
+          "title": "The U.S. Dollar Is Heading for Its Biggest Annual Gain in Over a Decade. That\u2019s a Big Problem for Corporate Profits."
+        },
+        {
+          "link": "https://www.trefis.com/stock/pm/articles/640843/rising-dollar-threatens-philip-morris-s-reported-sales/2026-12-31?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 16:25:05 +0000",
+          "source": "Yahoo Finance",
+          "title": "Rising Dollar Threatens Philip Morris's Reported Sales"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-rises-early-thursday-123216544.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 12:32:16 +0000",
+          "source": "Yahoo Finance",
+          "title": "US Dollar Rises Early Thursday Ahead of Jobless Claims, Natural Gas Stocks"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/currencies/articles/breaking-down-dollar-future-world-122617696.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 12:26:17 +0000",
+          "source": "Yahoo Finance",
+          "title": "Breaking down the dollar\u2019s future as the world\u2019s leading currency"
+        }
+      ],
+      "market": [
+        {
+          "link": "https://www.fool.com/investing/2026/12/31/the-stock-market-just-did-something-unprecedented-at-the-end-of-2026-and-history-says-its-clear-what-comes-next-for-stocks-in-2027/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:55:02 +0000",
+          "source": "Yahoo Finance",
+          "title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:01:59 +0000",
+          "source": "Yahoo Finance",
+          "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:00:52 +0000",
+          "source": "Yahoo Finance",
+          "title": "How the Mag 7 became the Lag 7 in 2026"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jetblue-frontier-plunge-over-11-192605435.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 19:26:05 +0000",
+          "source": "Yahoo Finance",
+          "title": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks"
+        },
+        {
+          "link": "https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 18:02:24 +0000",
+          "source": "Yahoo Finance",
+          "title": "This Boring Dollar Fund Beat the S&P 500 in 2026"
+        },
+        {
+          "link": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 16:37:42 +0000",
+          "source": "Yahoo Finance",
+          "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here\u2019s Why Evercore Sees Growth Stocks and NVDA Leading"
+        }
+      ]
+    },
+    "portfolio_symbols": {
+      "AAPL": [
+        {
+          "link": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 15:55:36 +0000",
+          "source": "Yahoo Finance",
+          "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade."
+        },
+        {
+          "link": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 14:00:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "What Apple needs to do \u2014 and not just say \u2014 about AI\u00a0in 2027"
+        }
+      ],
+      "AEM": [
+        {
+          "link": "https://247wallst.com/investing/2026/12/31/barrick-vs-agnico-eagle-smart-money-bought-both-miners-only-one-has-the-cost-moat-for-2027/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 13:17:27 +0000",
+          "source": "Yahoo Finance",
+          "title": "Barrick vs. Agnico Eagle: Smart Money Bought Both Miners\u2014Only One Has the Cost Moat for 2027"
+        },
+        {
+          "link": "https://www.trefis.com/stock/aem/articles/639088/agnico-eagle-s-calmer-year-still-spans-110-to-268/2026-12-29?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 23:53:18 +0000",
+          "source": "Yahoo Finance",
+          "title": "Agnico Eagle's Calmer Year Still Spans $110 To $268"
+        }
+      ],
+      "AENA.MC": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aena-bme-aena-stock-looks-001549455.html?.tsrc=rss",
+          "published": "Thu, 17 Dec 2026 00:15:49 +0000",
+          "source": "Yahoo Finance",
+          "title": "Aena (BME:AENA) Stock Looks Reasonable Despite Its 135% Five Year Run"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aena-bme-aena-stock-may-211720514.html?.tsrc=rss",
+          "published": "Mon, 16 Nov 2026 21:17:20 +0000",
+          "source": "Yahoo Finance",
+          "title": "Aena (BME:AENA) Stock May Be Fully Priced For Earnings Expectations"
+        }
+      ],
+      "AIR.PA": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/boeing-vs-airbus-valuation-risks-132624832.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 13:26:24 +0000",
+          "source": "Yahoo Finance",
+          "title": "Boeing vs Airbus: valuation risks and 2027 outlook compared"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aercap-air-europa-establish-joint-210000060.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 21:00:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "AerCap and Air Europa to Establish Joint Venture to Finance up to 17 Airbus A350 Aircraft"
+        }
+      ],
+      "AMD": [
+        {
+          "link": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:44:02 +0000",
+          "source": "Yahoo Finance",
+          "title": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027"
+        },
+        {
+          "link": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3&.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:37:15 +0000",
+          "source": "Yahoo Finance",
+          "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem"
+        }
+      ],
+      "BABA": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/week-e-commerce-alibaba-faces-123727066.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 12:37:27 +0000",
+          "source": "Yahoo Finance",
+          "title": "This Week In E-Commerce - Alibaba Faces Legal Challenges Amid Alleged Business Ties"
+        },
+        {
+          "link": "https://finance.yahoo.com/media-advertising/articles/live-nanjing-premieres-dec-31-052900852.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 05:29:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "'We Live in Nanjing' Premieres Dec. 31 on Youku and Netflix"
+        }
+      ],
+      "BARC.L": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-financial-group-jef-stock-110820937.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 11:08:20 +0000",
+          "source": "Yahoo Finance",
+          "title": "Jefferies Financial Group (JEF) Stock Sees Fair Value Cut As Analyst Views Split"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cost-cutting-plans-might-change-020636167.html?.tsrc=rss",
+          "published": "Tue, 29 Dec 2026 02:06:36 +0000",
+          "source": "Yahoo Finance",
+          "title": "Cost Cutting Plans Might Change The Case For Investing In Barclays Stock"
+        }
+      ],
+      "BP.L": [
+        {
+          "link": "https://finance.yahoo.com/markets/commodities/articles/glencore-stock-2-european-commodity-190805459.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 19:08:05 +0000",
+          "source": "Yahoo Finance",
+          "title": "Glencore Stock And 2 European Commodity Plays For Higher Energy And Metal Prices"
+        },
+        {
+          "link": "https://finance.yahoo.com/energy/articles/bp-conocophillips-rejoin-u-west-161954635.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 16:19:54 +0000",
+          "source": "Yahoo Finance",
+          "title": "BP and ConocoPhillips to rejoin U.S. West Coast oil lobby group"
+        }
+      ],
+      "CRCL": [
+        {
+          "link": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 19:42:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?"
+        },
+        {
+          "link": "https://www.tikr.com/blog/circle-is-down-68-from-its-may-high-what-will-it-take-to-get-back-to-140?ref=yahoofinance&tlnk=yf-261230-6ww7pxc3&.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 14:51:47 +0000",
+          "source": "Yahoo Finance",
+          "title": "Circle Is Down 68% From Its May High. What Will It Take to Get Back to $140?"
+        }
+      ],
+      "DBK.DE": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 19:06:49 +0000",
+          "source": "Yahoo Finance",
+          "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/norsk-hydro-ob-nhy-stock-170639149.html?.tsrc=rss",
+          "published": "Sun, 27 Dec 2026 17:06:39 +0000",
+          "source": "Yahoo Finance",
+          "title": "Norsk Hydro (OB:NHY) Stock Fair Value Edges Lower As Analysts Weigh Mixed Targets"
+        }
+      ],
+      "EZJ.L": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/form-8-3-easyjet-plc-091700736.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 09:17:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Form 8.3 easyJet Plc"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/options/articles/form-8-3-143000611.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 14:30:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Form 8.3"
+        }
+      ],
+      "GFS": [
+        {
+          "link": "https://www.tikr.com/blog/baird-picked-seagate-and-globalfoundries-for-2027-hard-drives-look-like-the-safer-shortage?ref=yahoofinance&tlnk=yf-261223-4x8hqfrf&.tsrc=rss",
+          "published": "Wed, 23 Dec 2026 18:06:55 +0000",
+          "source": "Yahoo Finance",
+          "title": "Baird Picked Seagate and GlobalFoundries for 2027. Hard Drives Look Like the Safer Shortage"
+        },
+        {
+          "link": "https://stocktwits.com/news-articles/markets/equity/baird-leaves-nvda-mu-off-2027-top-picks-keeps-gfs-stx-says-report-nvidia-chips-in-iranian-drones-spark-debate/cNdKWofRaec?.tsrc=rss",
+          "published": "Wed, 23 Dec 2026 07:42:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report \u2014 Nvidia Chips In Iranian Drones Spark Debate"
+        }
+      ],
+      "IAG.L": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/iag-lse-iag-stock-may-220840499.html?.tsrc=rss",
+          "published": "Mon, 07 Dec 2026 22:08:40 +0000",
+          "source": "Yahoo Finance",
+          "title": "IAG (LSE:IAG) Stock May Be 38% Undervalued After Revenue Growth Update"
+        },
+        {
+          "link": "https://www.proactiveinvestors.com/companies/news/1102818/citi-sees-increasingly-bearish-positioning-in-european-airlines-with-wizz-still-most-shorted-1102818.html?.tsrc=rss",
+          "published": "Wed, 02 Dec 2026 14:30:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Citi sees increasingly bearish positioning in European airlines, with Wizz still most shorted"
+        }
+      ],
+      "ISP.MI": [
+        {
+          "link": "https://finance.yahoo.com/energy/articles/intesa-sanpaolo-supports-u-energy-130000284.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 13:00:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Intesa Sanpaolo Supports U.S. Energy Infrastructure Development"
+        },
+        {
+          "link": "https://finance.yahoo.com/energy/articles/earthrise-energy-closes-750-million-180000701.html?.tsrc=rss",
+          "published": "Tue, 22 Dec 2026 18:00:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Earthrise Energy Closes $750 Million Financing for Shelby Solar Project in Cumberland and Coles Counties, Illinois"
+        }
+      ],
+      "LULU": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-greenskeeper-asset-management-exited-170300421.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:03:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Here\u2019s Why GreensKeeper Asset Management Exited lululemon athletica (LULU)"
+        },
+        {
+          "link": "https://www.tikr.com/blog/figs-soars-83-in-2026-after-raising-its-outlook-3-times-time-to-buy-before-its-first-2027-guide?ref=yahoofinance&tlnk=yf-261231-hr94fwr6&.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 01:20:24 +0000",
+          "source": "Yahoo Finance",
+          "title": "FIGS Soars 83% in 2026 After Raising Its Outlook 3 Times. Time to Buy Before Its First 2027 Guide?"
+        }
+      ],
+      "MKS.L": [
+        {
+          "link": "https://finance.yahoo.com/technology/articles/hacks-outages-push-investors-price-145039261.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 14:50:39 +0000",
+          "source": "Yahoo Finance",
+          "title": "Hacks and outages push investors to price in companies\u2019 tech dependence"
+        },
+        {
+          "link": "https://uk.finance.yahoo.com/news/m-predicts-least-boozy-christmas-130825636.html?.tsrc=rss",
+          "published": "Fri, 18 Dec 2026 13:08:25 +0000",
+          "source": "Yahoo Finance",
+          "title": "M&S predicts least boozy Christmas on record"
+        }
+      ],
+      "NDA-FI.HE": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nordea-hlse-nda-fi-stock-151510739.html?.tsrc=rss",
+          "published": "Thu, 10 Dec 2026 15:15:10 +0000",
+          "source": "Yahoo Finance",
+          "title": "Nordea (HLSE:NDA FI) Stock Could Be Below Fair Value Despite Its 135% Run"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nordea-hlse-nda-fi-stock-051910129.html?.tsrc=rss",
+          "published": "Wed, 11 Nov 2026 05:19:10 +0000",
+          "source": "Yahoo Finance",
+          "title": "Nordea (HLSE:NDA FI) Stock Could Be Undervalued On Money Laundering Case Fine"
+        }
+      ],
+      "NVDA": [
+        {
+          "link": "https://www.fool.com/investing/2026/12/31/prediction-a-usd10-000-investment-in-nvidia-on-the-first-trading-day-of-2027-will-be-worth-this-much-by-year-s-end/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:44:02 +0000",
+          "source": "Yahoo Finance",
+          "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End"
+        },
+        {
+          "link": "https://finance.yahoo.com/technology/ai/articles/tum-simforge-open-source-munich-135800976.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 20:42:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "/C O R R E C T I O N - SimForge, Inc/"
+        }
+      ],
+      "NVTS": [
+        {
+          "link": "https://www.tikr.com/blog/navitas-semiconductor-is-down-18-in-2026-while-arm-is-up-56-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-ccxh46qh&.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 19:07:41 +0000",
+          "source": "Yahoo Finance",
+          "title": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?"
+        },
+        {
+          "link": "https://www.tikr.com/blog/navitas-semiconductor-is-down-80-from-its-june-high-what-will-it-take-to-get-back-to-34?ref=yahoofinance&tlnk=yf-261230-7454469w&.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 13:58:52 +0000",
+          "source": "Yahoo Finance",
+          "title": "Navitas Semiconductor Is Down 80% From Its June High. What Will It Take to Get Back to $34?"
+        }
+      ],
+      "NWG.L": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-snowflake-howmet-205900857.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 20:59:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Top Stock Reports for Snowflake, Howmet & UPS"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-uk-large-cap-value-130643578.html?.tsrc=rss",
+          "published": "Mon, 21 Dec 2026 13:06:43 +0000",
+          "source": "Yahoo Finance",
+          "title": "3 UK Large Cap Value Stocks Drawing Takeover Interest"
+        }
+      ],
+      "ORCL": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 13:37:26 +0000",
+          "source": "Yahoo Finance",
+          "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback"
+        },
+        {
+          "link": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq&.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 18:26:59 +0000",
+          "source": "Yahoo Finance",
+          "title": "In 2028, Anthropic \u201cWill Be Broadcom\u2019s Largest Customer,\u201d per Gil Luria. Broadcom\u2019s Growth Now Rides on Two AI Labs"
+        }
+      ],
+      "PLTR": [
+        {
+          "link": "https://finance.yahoo.com/video/palantir-stock-closes-at-a-record-high-up-20-this-year-144127963.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 14:41:27 +0000",
+          "source": "Yahoo Finance",
+          "title": "Palantir stock closes at a record high, up 20% this year"
+        },
+        {
+          "link": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 13:36:36 +0000",
+          "source": "Yahoo Finance",
+          "title": "Palantir stock hits record high as its biggest Pentagon contract surges"
+        }
+      ],
+      "RYA.IR": [
+        {
+          "link": "https://uk.finance.yahoo.com/news/huge-uptick-scam-emails-come-072100113.html?.tsrc=rss",
+          "published": "Mon, 21 Dec 2026 07:21:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "'Huge uptick' in scam emails to come as wave of cyber attacks could get worse, experts say"
+        },
+        {
+          "link": "https://uk.finance.yahoo.com/news/ryanair-customer-data-stolen-cyber-184043665.html?.tsrc=rss",
+          "published": "Fri, 11 Dec 2026 18:40:43 +0000",
+          "source": "Yahoo Finance",
+          "title": "Ryanair and Jet2 customer data stolen in cyber attack"
+        }
+      ],
+      "SGLN.L": [],
+      "SHEL.L": [
+        {
+          "link": "https://finance.yahoo.com/energy/articles/saipem-lands-major-offshore-epci-155000396.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 15:50:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "Saipem Lands Major Offshore EPCI Contract With Initial Go-Ahead"
+        },
+        {
+          "link": "https://finance.yahoo.com/energy/articles/fortress-energy-resumes-lng-production-154600533.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 15:46:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "New Fortress Energy Resumes LNG Production at FLNG 1 Offshore Mexico"
+        }
+      ],
+      "SMCI": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-unveiled-180701153.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 18:07:01 +0000",
+          "source": "Yahoo Finance",
+          "title": "Super Micro Computer (SMCI) Unveiled New AI Storage Hardware, Where Does Fair Value Sit?"
+        },
+        {
+          "link": "https://247wallst.com/investing/2026/12/31/super-micro-lawsuit-claims-an-nvidia-inspector-was-paid-off-to-pass-data-centers/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 13:22:21 +0000",
+          "source": "Yahoo Finance",
+          "title": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers"
+        }
+      ],
+      "STM": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/position-exited-stmicroelectronics-stm-following-164242798.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 16:42:42 +0000",
+          "source": "Yahoo Finance",
+          "title": "Position Exited in STMicroelectronics (STM) Following Disappointing Results and Guidance"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-161636160.html?.tsrc=rss",
+          "published": "Tue, 22 Dec 2026 16:16:36 +0000",
+          "source": "Yahoo Finance",
+          "title": "European Equities Traded in the US as American Depositary Receipts Advance Tuesday"
+        }
+      ],
+      "STMPA.PA": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/position-exited-stmicroelectronics-stm-following-164242798.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 16:42:42 +0000",
+          "source": "Yahoo Finance",
+          "title": "Position Exited in STMicroelectronics (STM) Following Disappointing Results and Guidance"
+        },
+        {
+          "link": "https://finance.yahoo.com/technology/ai/articles/amd-stock-2-ai-chip-081153627.html?.tsrc=rss",
+          "published": "Thu, 24 Dec 2026 08:11:53 +0000",
+          "source": "Yahoo Finance",
+          "title": "AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure"
+        }
+      ],
+      "SWKS": [
+        {
+          "link": "https://www.barchart.com/story/news/9393046/skyworks-solutions-stock-is-swks-outperforming-the-technology-sector?.tsrc=rss",
+          "published": "Tue, 22 Dec 2026 12:43:40 +0000",
+          "source": "Yahoo Finance",
+          "title": "Skyworks Solutions Stock: Is SWKS Outperforming the Technology Sector?"
+        },
+        {
+          "link": "https://www.fool.com/earnings/takeaways/2026/12/18/skyworks-3-key-takeaways-for-long-term-investors/?.tsrc=rss",
+          "published": "Sat, 19 Dec 2026 04:02:28 +0000",
+          "source": "Yahoo Finance",
+          "title": "3 Things Investors Should Know About Skyworks' Earnings Call"
+        }
+      ],
+      "TSLA": [
+        {
+          "link": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 19:05:18 +0000",
+          "source": "Yahoo Finance",
+          "title": "Tesla debuts Optimus V3 in action"
+        },
+        {
+          "link": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 17:58:13 +0000",
+          "source": "Yahoo Finance",
+          "title": "Watch Telsa\u2019s Optimus Gen 3 robots face off in a soccer match"
+        }
+      ],
+      "TTE.PA": [
+        {
+          "link": "https://www.tikr.com/blog/a-15-billion-fund-bought-these-3-dividend-stocks-last-quarter?ref=yahoofinancedividend&tlnk=yf-261231-p6jx5j43&.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 16:23:30 +0000",
+          "source": "Yahoo Finance",
+          "title": "A $15 Billion Fund Bought These 3 Dividend Stocks Last Quarter"
+        },
+        {
+          "link": "https://www.energymonitor.ai/news/totalenergies-oqae-327mw-renewable-projects-oman/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 10:51:27 +0000",
+          "source": "Yahoo Finance",
+          "title": "TotalEnergies, OQAE unveil 327MW renewable projects in Oman"
+        }
+      ],
+      "UBER": [
+        {
+          "link": "https://www.trefis.com/stock/uber/articles/640646/uber-stock-the-driverless-story-has-changed/2026-12-31?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 16:05:10 +0000",
+          "source": "Yahoo Finance",
+          "title": "Uber Stock: The Driverless Story Has Changed"
+        },
+        {
+          "link": "https://www.tikr.com/blog/rosenblatts-90-target-says-ubers-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261231-vp84w3x2&.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 15:29:07 +0000",
+          "source": "Yahoo Finance",
+          "title": "Rosenblatt\u2019s $90 Target Says Uber\u2019s Selloff Went Too Far"
+        }
+      ],
+      "UCG.MI": [
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/unicredit-stock-2-italian-bank-060717540.html?.tsrc=rss",
+          "published": "Mon, 28 Dec 2026 06:07:17 +0000",
+          "source": "Yahoo Finance",
+          "title": "UniCredit Stock And 2 Italian Bank Shares Tied to Sovereign Spreads"
+        },
+        {
+          "link": "https://app.moby.co/home/news/news-unicredit-is-finally-getting-the-commerzbank-it-wants?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+          "published": "Tue, 22 Dec 2026 17:01:21 +0000",
+          "source": "Yahoo Finance",
+          "title": "UniCredit Is Finally Getting the Commerzbank It Wants"
+        }
+      ],
+      "UNH": [
+        {
+          "link": "https://247wallst.com/investing/2026/12/30/they-would-run-away-from-this-deal-in-a-second-mark-cuban-just-wrote-of-unitedhealths-latest-takeover-bid-heres-the-math-for-a-71-year-old-retiree-on-one-of-its-medicare-plans-who-needs-both/?.tsrc=rss",
+          "published": "Thu, 31 Dec 2026 01:17:00 +0000",
+          "source": "Yahoo Finance",
+          "title": "\u2018They Would Run Away From This Deal in a Second,\u2019 Mark Cuban Just Wrote of UnitedHealth\u2019s Latest Takeover Bid. Here\u2019s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed"
+        },
+        {
+          "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-dips-more-215005135.html?.tsrc=rss",
+          "published": "Wed, 30 Dec 2026 21:50:05 +0000",
+          "source": "Yahoo Finance",
+          "title": "UnitedHealth Group (UNH) Dips More Than Broader Market: What You Should Know"
+        }
+      ]
+    },
+    "source": "Yahoo Finance RSS"
+  },
+  "prediction": {
+    "confidence": 71.82,
+    "expected_market": "Distribution",
+    "next_day_bias": "Cautious",
+    "stance": "Cautious"
+  },
+  "reasoning": [
+    "Score is a weighted blend of liquidity, credit, AI fundamentals, breadth, valuation, macro, and geopolitical proxies.",
+    "Each subscore uses stable, explainable market-derived indicators so records remain comparable over time."
+  ],
+  "risk_regime": "Distribution",
+  "stance": "Cautious",
+  "sub_scores": {
+    "ai_fundamentals": {
+      "contributions": [],
+      "evidence": [
+        {
+          "display": "-11.12%",
+          "field": "return_20d",
+          "label": "NVDA 20-day return",
+          "symbol": "NVDA",
+          "value": -11.1191635175378
+        },
+        {
+          "display": "-5.35%",
+          "field": "return_20d",
+          "label": "SMH 20-day return",
+          "symbol": "SMH",
+          "value": -5.3533009758181205
+        },
+        {
+          "display": "-3.89%",
+          "field": "return_20d",
+          "label": "SOXX 20-day return",
+          "symbol": "SOXX",
+          "value": -3.8892078807251873
+        },
+        {
+          "display": "True",
+          "field": "above_50d",
+          "label": "AVGO above 50-day",
+          "symbol": "AVGO",
+          "value": true
+        }
+      ],
+      "reasoning": [
+        "This checks whether the actual AI stock group is acting healthy.",
+        "If NVDA, SMH, and SOXX are weak, the AI story may still be good but the trade is not confirming it."
+      ],
+      "score": 40.52
+    },
+    "credit": {
+      "contributions": [],
+      "evidence": [
+        {
+          "display": "-0.96%",
+          "field": "return_20d",
+          "label": "HYG 20-day return",
+          "symbol": "HYG",
+          "value": -0.9629254300294599
+        },
+        {
+          "display": "-1.11%",
+          "field": "return_20d",
+          "label": "JNK 20-day return",
+          "symbol": "JNK",
+          "value": -1.114872688050561
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "HYG above 50-day",
+          "symbol": "HYG",
+          "value": false
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "JNK above 50-day",
+          "symbol": "JNK",
+          "value": false
+        }
+      ],
+      "reasoning": [
+        "This asks: are investors still comfortable taking risk?",
+        "If bond-market risk appetite is weak, be careful adding to volatile AI names."
+      ],
+      "score": 37.75
+    },
+    "geopolitical_risk": {
+      "contributions": [
+        {
+          "label": "VIX fear",
+          "points": 8,
+          "value": 17.9,
+          "why": "VIX shows whether fear is spreading into broad market pricing."
+        },
+        {
+          "label": "Oil shock",
+          "points": 6,
+          "value": -0.63,
+          "why": "A fast oil move can lift inflation fear and hurt growth-stock multiples."
+        },
+        {
+          "label": "Gold bid",
+          "points": 6,
+          "value": -0.85,
+          "why": "Gold rising quickly can mean investors are paying for safety."
+        },
+        {
+          "label": "Dollar bid",
+          "points": -4,
+          "value": 1.05,
+          "why": "A stronger dollar often tightens global financial conditions."
+        },
+        {
+          "label": "QQQ shock",
+          "points": -3,
+          "value": -2.18,
+          "why": "QQQ weakness shows the risk is hitting growth and mega-cap tech."
+        },
+        {
+          "label": "Energy over AI",
+          "points": -9,
+          "value": 6.57,
+          "why": "Energy outperforming chips can signal rotation away from AI toward oil shock beneficiaries."
+        }
+      ],
+      "evidence": [
+        {
+          "display": "17.9",
+          "field": "close",
+          "label": "VIX level",
+          "symbol": "^VIX",
+          "value": 17.9
+        },
+        {
+          "display": "-1.51%",
+          "field": "return_5d",
+          "label": "SPY 5-day return",
+          "symbol": "SPY",
+          "value": -1.5072717948170888
+        },
+        {
+          "display": "-2.18%",
+          "field": "return_5d",
+          "label": "QQQ 5-day return",
+          "symbol": "QQQ",
+          "value": -2.176415229359241
+        },
+        {
+          "display": "-0.54%",
+          "field": "return_5d",
+          "label": "Brent oil 5-day return",
+          "symbol": "BZ=F",
+          "value": -0.540538322326789
+        },
+        {
+          "display": "-0.73%",
+          "field": "return_5d",
+          "label": "WTI oil 5-day return",
+          "symbol": "CL=F",
+          "value": -0.725801442664531
+        },
+        {
+          "display": "-0.85%",
+          "field": "return_5d",
+          "label": "Gold 5-day return",
+          "symbol": "GC=F",
+          "value": -0.8511592374361276
+        },
+        {
+          "display": "1.05%",
+          "field": "return_5d",
+          "label": "Dollar 5-day return",
+          "symbol": "DX-Y.NYB",
+          "value": 1.0538629015550471
+        },
+        {
+          "display": "-2.63%",
+          "field": "return_5d",
+          "label": "Long bond 5-day return",
+          "symbol": "TLT",
+          "value": -2.62861187418465
+        },
+        {
+          "display": "2.0%",
+          "field": "return_5d",
+          "label": "Energy stocks 5-day return",
+          "symbol": "XLE",
+          "value": 1.9986983750617915
+        }
+      ],
+      "reasoning": [
+        "This checks whether a shock is moving from headlines into oil, safe havens, volatility, and AI stocks.",
+        "If oil, gold, dollar, and VIX rise together while QQQ/SMH weaken, reduce risk before the story gets priced in."
+      ],
+      "score": 70.9
+    },
+    "liquidity": {
+      "contributions": [
+        {
+          "label": "VIX calm",
+          "points": 8,
+          "value": 17.9,
+          "why": "Lower fear makes it easier for money to stay in AI and growth stocks."
+        },
+        {
+          "label": "Dollar move",
+          "points": -6,
+          "value": 2.53,
+          "why": "A stronger dollar can pull money away from risk assets."
+        },
+        {
+          "label": "10Y yield level",
+          "points": -7,
+          "value": 5.2,
+          "why": "Lower or stable yields are friendlier to growth stocks."
+        },
+        {
+          "label": "10Y 20-day move",
+          "points": 2,
+          "value": 2.44,
+          "why": "Falling yields usually give AI stocks more breathing room."
+        },
+        {
+          "label": "SPY trend",
+          "points": -8,
+          "value": false,
+          "why": "S&P 500 above its 50-day average means the broad market is still holding up."
+        },
+        {
+          "label": "QQQ trend",
+          "points": -12,
+          "value": false,
+          "why": "QQQ below its 50-day average warns that tech/growth may be losing support."
+        },
+        {
+          "label": "HYG trend",
+          "points": -8,
+          "value": false,
+          "why": "High-yield bonds below trend suggest investors are less comfortable taking risk."
+        },
+        {
+          "label": "SMH trend",
+          "points": -8,
+          "value": false,
+          "why": "Chip-stock trend matters because AI leadership depends heavily on semiconductors."
+        }
+      ],
+      "evidence": [
+        {
+          "display": "17.9",
+          "field": "close",
+          "label": "VIX level",
+          "symbol": "^VIX",
+          "value": 17.9
+        },
+        {
+          "display": "2.53%",
+          "field": "return_20d",
+          "label": "Dollar 20-day return",
+          "symbol": "DX-Y.NYB",
+          "value": 2.5286160827400206
+        },
+        {
+          "display": "5.2",
+          "field": "close",
+          "label": "10Y Treasury yield proxy",
+          "symbol": "^TNX",
+          "value": 5.2
+        },
+        {
+          "display": "2.44%",
+          "field": "return_20d",
+          "label": "10Y yield 20-day change",
+          "symbol": "^TNX",
+          "value": 2.4428684003152235
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "SPY above 50-day",
+          "symbol": "SPY",
+          "value": false
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "QQQ above 50-day",
+          "symbol": "QQQ",
+          "value": false
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "Equal-weight S&P above 50-day",
+          "symbol": "RSP",
+          "value": false
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "HYG above 50-day",
+          "symbol": "HYG",
+          "value": false
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "SMH above 50-day",
+          "symbol": "SMH",
+          "value": false
+        },
+        {
+          "display": "False",
+          "field": "above_50d",
+          "label": "SOXX above 50-day",
+          "symbol": "SOXX",
+          "value": false
+        }
+      ],
+      "reasoning": [
+        "This asks whether today's funding environment is friendly to AI and growth stocks.",
+        "It combines fear, the dollar, rates, credit, broad-market trend, and chip-stock trend."
+      ],
+      "score": 40.48
+    },
+    "macro_risk": {
+      "contributions": [],
+      "evidence": [
+        {
+          "display": "5.2",
+          "field": "close",
+          "label": "10Y Treasury yield proxy",
+          "symbol": "^TNX",
+          "value": 5.2
+        },
+        {
+          "display": "2.44%",
+          "field": "return_20d",
+          "label": "10Y yield 20-day change",
+          "symbol": "^TNX",
+          "value": 2.4428684003152235
+        },
+        {
+          "display": "2.53%",
+          "field": "return_20d",
+          "label": "Dollar 20-day return",
+          "symbol": "DX-Y.NYB",
+          "value": 2.5286160827400206
+        }
+      ],
+      "reasoning": [
+        "Rates and the dollar can push growth stocks around.",
+        "If rates rise fast, AI stocks can fall even when company news is still good."
+      ],
+      "score": 42.63
+    },
+    "market_breadth": {
+      "contributions": [],
+      "evidence": [
+        {
+          "display": "False",
+          "field": "above_200d",
+          "label": "SPY above 200-day",
+          "symbol": "SPY",
+          "value": false
+        },
+        {
+          "display": "False",
+          "field": "above_200d",
+          "label": "QQQ above 200-day",
+          "symbol": "QQQ",
+          "value": false
+        },
+        {
+          "display": "-2.86%",
+          "field": "return_20d",
+          "label": "Equal-weight S&P 20-day return",
+          "symbol": "RSP",
+          "value": -2.8594841740161137
+        },
+        {
+          "display": "-6.14%",
+          "field": "return_20d",
+          "label": "Small-cap 20-day return",
+          "symbol": "IWM",
+          "value": -6.1414629521556074
+        }
+      ],
+      "reasoning": [
+        "This asks whether the rally is broad or just a few big names.",
+        "A broad rally is safer. A narrow rally means AI leaders can get crowded fast."
+      ],
+      "score": 35.2
+    },
+    "valuation_risk": {
+      "contributions": [],
+      "evidence": [
+        {
+          "display": "-2.03%",
+          "field": "distance_from_200d",
+          "label": "SPY distance from 200-day",
+          "symbol": "SPY",
+          "value": -2.0270308361981737
+        },
+        {
+          "display": "-3.98%",
+          "field": "distance_from_200d",
+          "label": "QQQ distance from 200-day",
+          "symbol": "QQQ",
+          "value": -3.9835799309954845
+        },
+        {
+          "display": "-18.72%",
+          "field": "distance_from_200d",
+          "label": "SMH distance from 200-day",
+          "symbol": "SMH",
+          "value": -18.71972088794437
+        },
+        {
+          "display": "-31.62%",
+          "field": "distance_from_200d",
+          "label": "NVDA distance from 200-day",
+          "symbol": "NVDA",
+          "value": -31.615303413009034
+        }
+      ],
+      "reasoning": [
+        "This checks whether prices have already run too far.",
+        "If this weakens, new buys need more patience because the easy move may already be priced in."
+      ],
+      "score": 90.0
+    }
+  }
+}
